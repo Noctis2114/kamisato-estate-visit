@@ -1,0 +1,1 @@
+import{a as e}from"./game-BxaetTO4-estate-604385b92ee0-a674053c.js";export{e as KoiDex};

@@ -1,0 +1,2303 @@
+{
+  "baseHead": "ba2e68f7e7a2459476b8789cef7d0400f3101a38",
+  "releaseId": "604385b92ee0",
+  "entry": "index-C9yL8V4g-estate-604385b92ee0-1c5996ac.js",
+  "semanticModules": 6,
+  "helperModules": 1,
+  "copiedImporters": 216,
+  "originalsUnchanged": true,
+  "cacheRevision": "4c8e3b69297e",
+  "materializedPins": 451,
+  "changes": [
+    {
+      "name": "idb-Bw8Vz8T8.js",
+      "label": "abort queued transaction on factory throw; settle open rejection"
+    },
+    {
+      "name": "backup-ring-DwZ9mYTj.js",
+      "label": "reuse existing async SHA256 with synchronous fallback"
+    },
+    {
+      "name": "backup-ring-DwZ9mYTj.js",
+      "label": "reject unverifiable recovery snapshot"
+    },
+    {
+      "name": "backup-folder-9icBXPib.js",
+      "label": "millisecond generation name"
+    },
+    {
+      "name": "backup-folder-9icBXPib.js",
+      "label": "recognize legacy and unique generations"
+    },
+    {
+      "name": "backup-folder-9icBXPib.js",
+      "label": "abort failed stream; verify readback; serialize unique writes; prune verified history"
+    },
+    {
+      "name": "room-DXBbTkzY.js",
+      "label": "table/list relation rows"
+    },
+    {
+      "name": "room-DXBbTkzY.js",
+      "label": "surface resolver and source permission"
+    },
+    {
+      "name": "workspace-db-Bl_sbHub.js",
+      "label": "capture card relation callbacks outside property map"
+    },
+    {
+      "name": "workspace-db-Bl_sbHub.js",
+      "label": "shared card target choices and permissions"
+    },
+    {
+      "name": "workspace-db-Bl_sbHub.js",
+      "label": "form resolver/permission callbacks"
+    },
+    {
+      "name": "workspace-db-Bl_sbHub.js",
+      "label": "form choices and parent permission"
+    },
+    {
+      "name": "page-chrome-DSyclpxI.js",
+      "label": "full-page same valid target choices"
+    },
+    {
+      "name": "workspace-db-Bl_sbHub.js",
+      "label": "relation accessible label follows visible names"
+    }
+  ],
+  "mapping": {
+    "activation-card-BLeWl-T5.js": "activation-card-BLeWl-T5-estate-604385b92ee0-d13bb880.js",
+    "add-deadline-BBnhS6hm.js": "add-deadline-BBnhS6hm-estate-604385b92ee0-263be67d.js",
+    "ai-autofill-XZVPm_5C.js": "ai-autofill-XZVPm_5C-estate-604385b92ee0-d2ac558b.js",
+    "ai-local-D8HAw0mz.js": "ai-local-D8HAw0mz-estate-604385b92ee0-94f8541a.js",
+    "ai-panel-C49GPxXX.js": "ai-panel-C49GPxXX-estate-604385b92ee0-769bc343.js",
+    "answer-ckaAIRyq.js": "answer-ckaAIRyq-estate-604385b92ee0-8a348b67.js",
+    "apply-controls-BQnu30RE.js": "apply-controls-BQnu30RE-estate-604385b92ee0-1f88e5d9.js",
+    "ask-notes-BPFUz7aJ.js": "ask-notes-BPFUz7aJ-estate-604385b92ee0-c76fde88.js",
+    "asset-browser-CoYuI1fC.js": "asset-browser-CoYuI1fC-estate-604385b92ee0-7de79ebc.js",
+    "asset-copy-DYaZSj7u.js": "asset-copy-DYaZSj7u-estate-604385b92ee0-87a1e173.js",
+    "asset-preview-CRWOAhUo.js": "asset-preview-CRWOAhUo-estate-604385b92ee0-a7640686.js",
+    "automations-Cw3AtOG3.js": "automations-Cw3AtOG3-estate-604385b92ee0-c2230a2f.js",
+    "automations-DUMxJ3yx.js": "automations-DUMxJ3yx-estate-604385b92ee0-55956d7a.js",
+    "ayaka-room-ClSg7_xw.js": "ayaka-room-ClSg7_xw-estate-604385b92ee0-15edad5d.js",
+    "backup-card-Dsml3uJH.js": "backup-card-Dsml3uJH-estate-604385b92ee0-47d18f0f.js",
+    "backup-folder-9icBXPib.js": "backup-folder-9icBXPib-estate-604385b92ee0-7b59dd78.js",
+    "backup-ring-DwZ9mYTj.js": "backup-ring-DwZ9mYTj-estate-604385b92ee0-7cf5b18e.js",
+    "bayes-card-BFJkNEO6.js": "bayes-card-BFJkNEO6-estate-604385b92ee0-3082f695.js",
+    "bible-reader-D6LAQo1t.js": "bible-reader-D6LAQo1t-estate-604385b92ee0-cd8e04c1.js",
+    "calendar-view-CiFRLk1S.js": "calendar-view-CiFRLk1S-estate-604385b92ee0-ee2834b1.js",
+    "capture-to-workspace-BbFJBo-1.js": "capture-to-workspace-BbFJBo-1-estate-604385b92ee0-a636bdfd.js",
+    "chess-go-4uXZJd1s.js": "chess-go-4uXZJd1s-estate-604385b92ee0-aa74a207.js",
+    "cloud-cover-pYSEVGBa.js": "cloud-cover-pYSEVGBa-estate-604385b92ee0-8c772555.js",
+    "code-fx-73xjFJ6L.js": "code-fx-73xjFJ6L-estate-604385b92ee0-6c78a65c.js",
+    "command-palette-D3_cMSmR.js": "command-palette-D3_cMSmR-estate-604385b92ee0-354b6a46.js",
+    "complexity-card-C1SV73y_.js": "complexity-card-C1SV73y_-estate-604385b92ee0-b7f569d6.js",
+    "continue-BsClau5x.js": "continue-BsClau5x-estate-604385b92ee0-afd16a88.js",
+    "continue-card-CQzPp3YN.js": "continue-card-CQzPp3YN-estate-604385b92ee0-4f74ba3a.js",
+    "countdown-card-uWHaTZdh.js": "countdown-card-uWHaTZdh-estate-604385b92ee0-8b370442.js",
+    "courtyard-BnX_zMGo.js": "courtyard-BnX_zMGo-estate-604385b92ee0-9304de2d.js",
+    "deck-CChPW9O0.js": "deck-CChPW9O0-estate-604385b92ee0-93d8a07e.js",
+    "dex-CErwh9AY.js": "dex-CErwh9AY-estate-604385b92ee0-460a7e57.js",
+    "diagnostics-E4xH3aPX.js": "diagnostics-E4xH3aPX-estate-604385b92ee0-20463fd0.js",
+    "draft-tasks-card-BbPtdlvx.js": "draft-tasks-card-BbPtdlvx-estate-604385b92ee0-2c2cb888.js",
+    "draft-ui-CpwT4brq.js": "draft-ui-CpwT4brq-estate-604385b92ee0-9329096c.js",
+    "editor-DwMXSm7P.js": "editor-DwMXSm7P-estate-604385b92ee0-813c5fb9.js",
+    "error-ledger-yOFQ1y41.js": "error-ledger-yOFQ1y41-estate-604385b92ee0-caa72528.js",
+    "error-net-Bl9U0xKh.js": "error-net-Bl9U0xKh-estate-604385b92ee0-b2938e5f.js",
+    "estate-assistant-Cqy0D996.js": "estate-assistant-Cqy0D996-estate-604385b92ee0-00c8adbf.js",
+    "estate-credits-B-HjlycB.js": "estate-credits-B-HjlycB-estate-604385b92ee0-86609c3d.js",
+    "estate-map-C5JX19HX.js": "estate-map-C5JX19HX-estate-604385b92ee0-1e0876a0.js",
+    "estate-map-Cxg9B-3j.js": "estate-map-Cxg9B-3j-estate-604385b92ee0-af7a553d.js",
+    "estate-painting-BoDwJozI.js": "estate-painting-BoDwJozI-estate-604385b92ee0-201995c1.js",
+    "estate-restore-9873Tsn_.js": "estate-restore-9873Tsn_-estate-604385b92ee0-54b60e60.js",
+    "estate-scenery-cFJPeyGx.js": "estate-scenery-cFJPeyGx-estate-604385b92ee0-3b04ee12.js",
+    "estate-settings-BBlP-ZIO.js": "estate-settings-BBlP-ZIO-estate-604385b92ee0-83515443.js",
+    "estate-sync-peer-B2Y3Il2l.js": "estate-sync-peer-B2Y3Il2l-estate-604385b92ee0-55c21d30.js",
+    "estate-weather-eTgw93Ry.js": "estate-weather-eTgw93Ry-estate-604385b92ee0-2d76d0ad.js",
+    "fish-CN39ax4K.js": "fish-CN39ax4K-estate-604385b92ee0-66d7a331.js",
+    "flashcards-card-DUi3M2Iy.js": "flashcards-card-DUi3M2Iy-estate-604385b92ee0-a3f13251.js",
+    "focus-timer-CRB1J0O1.js": "focus-timer-CRB1J0O1-estate-604385b92ee0-b9c84623.js",
+    "formula-card-BGnRRYeE.js": "formula-card-BGnRRYeE-estate-604385b92ee0-22f49132.js",
+    "fx-converter-Dlv2c_ti.js": "fx-converter-Dlv2c_ti-estate-604385b92ee0-89f311d0.js",
+    "game-AoTOvVAf.js": "game-AoTOvVAf-estate-604385b92ee0-c276a10c.js",
+    "game-B0zzTonk.js": "game-B0zzTonk-estate-604385b92ee0-bd6c3cbc.js",
+    "game-B8Eba2jO.js": "game-B8Eba2jO-estate-604385b92ee0-9fe8e6c5.js",
+    "game-BCmGJzHf.js": "game-BCmGJzHf-estate-604385b92ee0-865210e1.js",
+    "game-BENdsIh9.js": "game-BENdsIh9-estate-604385b92ee0-1334bff6.js",
+    "game-BEawbeac.js": "game-BEawbeac-estate-604385b92ee0-3a3b69d7.js",
+    "game-BHKKiUlG.js": "game-BHKKiUlG-estate-604385b92ee0-cf7bade9.js",
+    "game-BK6fUdBB.js": "game-BK6fUdBB-estate-604385b92ee0-1b47ee68.js",
+    "game-Bf6pmdwR.js": "game-Bf6pmdwR-estate-604385b92ee0-f7105a29.js",
+    "game-BjOc5GMd.js": "game-BjOc5GMd-estate-604385b92ee0-d865188e.js",
+    "game-Bjj2vpIk.js": "game-Bjj2vpIk-estate-604385b92ee0-de4bd514.js",
+    "game-BpPq_N2D.js": "game-BpPq_N2D-estate-604385b92ee0-7f283cac.js",
+    "game-Bppe1nyV.js": "game-Bppe1nyV-estate-604385b92ee0-29377bb0.js",
+    "game-BtxseHH9.js": "game-BtxseHH9-estate-604385b92ee0-babac383.js",
+    "game-BxaetTO4.js": "game-BxaetTO4-estate-604385b92ee0-a674053c.js",
+    "game-ByJCtOWx.js": "game-ByJCtOWx-estate-604385b92ee0-468c3706.js",
+    "game-CDAKCrFn.js": "game-CDAKCrFn-estate-604385b92ee0-a5f56fef.js",
+    "game-CHeH5L_Z.js": "game-CHeH5L_Z-estate-604385b92ee0-5a13ba19.js",
+    "game-CIzLPu2E.js": "game-CIzLPu2E-estate-604385b92ee0-aaac426c.js",
+    "game-CRJsOEo3.js": "game-CRJsOEo3-estate-604385b92ee0-6bcb5113.js",
+    "game-Cb0oSBeu.js": "game-Cb0oSBeu-estate-604385b92ee0-a01c94c7.js",
+    "game-CgN83890.js": "game-CgN83890-estate-604385b92ee0-3430eca5.js",
+    "game-CuORd8ef.js": "game-CuORd8ef-estate-604385b92ee0-cacee76f.js",
+    "game-CxKOHVzx.js": "game-CxKOHVzx-estate-604385b92ee0-c512998b.js",
+    "game-DNcQXCCE.js": "game-DNcQXCCE-estate-604385b92ee0-d31c1a14.js",
+    "game-DOBz1lST.js": "game-DOBz1lST-estate-604385b92ee0-7fdbc992.js",
+    "game-DPwHOm3O.js": "game-DPwHOm3O-estate-604385b92ee0-27ccd6d9.js",
+    "game-DQCj4lPR.js": "game-DQCj4lPR-estate-604385b92ee0-3708aa68.js",
+    "game-DcCUQMYh.js": "game-DcCUQMYh-estate-604385b92ee0-b10ee03f.js",
+    "game-DgZEYCBs.js": "game-DgZEYCBs-estate-604385b92ee0-fd7fa6fb.js",
+    "game-Dn_N1y0i.js": "game-Dn_N1y0i-estate-604385b92ee0-1de1ad96.js",
+    "game-DqqPqaH9.js": "game-DqqPqaH9-estate-604385b92ee0-cd0b9aee.js",
+    "game-Ds_Xy7Ov.js": "game-Ds_Xy7Ov-estate-604385b92ee0-c4ae78f6.js",
+    "game-Dvg3sp9a.js": "game-Dvg3sp9a-estate-604385b92ee0-a6b237ff.js",
+    "game-FfSz4C8Q.js": "game-FfSz4C8Q-estate-604385b92ee0-2e395f7c.js",
+    "game-PipOKtdv.js": "game-PipOKtdv-estate-604385b92ee0-fbad1bc6.js",
+    "game-RPpEY3Wt.js": "game-RPpEY3Wt-estate-604385b92ee0-4750328d.js",
+    "game-UKPu2Et9.js": "game-UKPu2Et9-estate-604385b92ee0-3b4d9ab9.js",
+    "game-Vw8WnyHu.js": "game-Vw8WnyHu-estate-604385b92ee0-962fe1df.js",
+    "game-b93bZL1E.js": "game-b93bZL1E-estate-604385b92ee0-fff4c5be.js",
+    "game-cP7gSXPs.js": "game-cP7gSXPs-estate-604385b92ee0-8c384d09.js",
+    "game-e3Ai6Oww.js": "game-e3Ai6Oww-estate-604385b92ee0-42fc39b9.js",
+    "game-f9DbI4pG.js": "game-f9DbI4pG-estate-604385b92ee0-53e7219e.js",
+    "game-room-themes-Bi_XHhGA.js": "game-room-themes-Bi_XHhGA-estate-604385b92ee0-d52fc139.js",
+    "game-sound-switch-Cq1fxXlA.js": "game-sound-switch-Cq1fxXlA-estate-604385b92ee0-57107791.js",
+    "game-vCfpJu5a.js": "game-vCfpJu5a-estate-604385b92ee0-3c6334f2.js",
+    "game-z25kmcf_.js": "game-z25kmcf_-estate-604385b92ee0-9633efea.js",
+    "garden-card-Dl3XIFrA.js": "garden-card-Dl3XIFrA-estate-604385b92ee0-e2a8ec29.js",
+    "gpa-card-ChqTdi3S.js": "gpa-card-ChqTdi3S-estate-604385b92ee0-2cd71425.js",
+    "handbook-D1tjr0K-.js": "handbook-D1tjr0K--estate-604385b92ee0-1e136c0d.js",
+    "heron-room-B6AdjWRJ.js": "heron-room-B6AdjWRJ-estate-604385b92ee0-1f1b4708.js",
+    "history-store-DMMuyn7_.js": "history-store-DMMuyn7_-estate-604385b92ee0-1db0367d.js",
+    "home-layout-D-jaGa11.js": "home-layout-D-jaGa11-estate-604385b92ee0-049bbc10.js",
+    "home-layout-panel-Jsngk6Se.js": "home-layout-panel-Jsngk6Se-estate-604385b92ee0-8d741426.js",
+    "home-layout-picker-s3F14cok.js": "home-layout-picker-s3F14cok-estate-604385b92ee0-0edcc7d0.js",
+    "idb-Bw8Vz8T8.js": "idb-Bw8Vz8T8-estate-604385b92ee0-06421820.js",
+    "import-export-BxbhFkO3.js": "import-export-BxbhFkO3-estate-604385b92ee0-bc1ce8f0.js",
+    "index-C9yL8V4g.js": "index-C9yL8V4g-estate-604385b92ee0-1c5996ac.js",
+    "library-BQ0AXaCJ.js": "library-BQ0AXaCJ-estate-604385b92ee0-3086ea57.js",
+    "library-YprIbrnL.js": "library-YprIbrnL-estate-604385b92ee0-383a2aa2.js",
+    "library-export-Cn7s1vY-.js": "library-export-Cn7s1vY--estate-604385b92ee0-203500c8.js",
+    "library-ops-CvRpMpoF.js": "library-ops-CvRpMpoF-estate-604385b92ee0-425202a4.js",
+    "live-D1A1aztj.js": "live-D1A1aztj-estate-604385b92ee0-c1062587.js",
+    "live-cards-Cj8zXo-8.js": "live-cards-Cj8zXo-8-estate-604385b92ee0-d70dd754.js",
+    "live-save-BbU9qyo5.js": "live-save-BbU9qyo5-estate-604385b92ee0-d8fea05a.js",
+    "load-CnghlqFY.js": "load-CnghlqFY-estate-604385b92ee0-832e30b3.js",
+    "loading-vitals-card-CPTKS4r3.js": "loading-vitals-card-CPTKS4r3-estate-604385b92ee0-de113ba1.js",
+    "markdown-html-Du-te07R.js": "markdown-html-Du-te07R-estate-604385b92ee0-c6d4a82f.js",
+    "matrix-card-CBNi0_-1.js": "matrix-card-CBNi0_-1-estate-604385b92ee0-2bb9c35f.js",
+    "media-BtT0feGD.js": "media-BtT0feGD-estate-604385b92ee0-cd43f62c.js",
+    "media-store-VHkLesPn.js": "media-store-VHkLesPn-estate-604385b92ee0-27b49e9e.js",
+    "media-view-DGLf4CKC.js": "media-view-DGLf4CKC-estate-604385b92ee0-c238b24c.js",
+    "menus-B5XKRNcf.js": "menus-B5XKRNcf-estate-604385b92ee0-946daaf8.js",
+    "metrics-card-BbR38Ek2.js": "metrics-card-BbR38Ek2-estate-604385b92ee0-944eadf8.js",
+    "model-C-zKzXm4.js": "model-C-zKzXm4-estate-604385b92ee0-02484429.js",
+    "money-view-WAwQYe7M.js": "money-view-WAwQYe7M-estate-604385b92ee0-f8d47b90.js",
+    "notion-card-D0_R9a0f.js": "notion-card-D0_R9a0f-estate-604385b92ee0-1543028e.js",
+    "notion-port-DYCTFh27.js": "notion-port-DYCTFh27-estate-604385b92ee0-e9bbe3d6.js",
+    "offline-readiness-card-CqbiwcNr.js": "offline-readiness-card-CqbiwcNr-estate-604385b92ee0-e918ed3e.js",
+    "page-chrome-DSyclpxI.js": "page-chrome-DSyclpxI-estate-604385b92ee0-839227f8.js",
+    "page-ydUsDuIA.js": "page-ydUsDuIA-estate-604385b92ee0-2742bea4.js",
+    "pagoda-grid-CLMTjxze.js": "pagoda-grid-CLMTjxze-estate-604385b92ee0-db9f3b59.js",
+    "paste-lines-DkylKTa9.js": "paste-lines-DkylKTa9-estate-604385b92ee0-adc98cb1.js",
+    "phrase-browser-BwR2Fb5J.js": "phrase-browser-BwR2Fb5J-estate-604385b92ee0-4488a417.js",
+    "postcards-panel-GUL0VF2s.js": "postcards-panel-GUL0VF2s-estate-604385b92ee0-38adbaa3.js",
+    "prefs-DSS1s72f.js": "prefs-DSS1s72f-estate-604385b92ee0-32991ef4.js",
+    "prompts-card-BsUD5O0L.js": "prompts-card-BsUD5O0L-estate-604385b92ee0-8d834b5d.js",
+    "quote-wall-Wfi5-1vI.js": "quote-wall-Wfi5-1vI-estate-604385b92ee0-4772d16c.js",
+    "quotes-S-mZp5Y5.js": "quotes-S-mZp5Y5-estate-604385b92ee0-d8bb3b1d.js",
+    "reading-card-Zw5tepUI.js": "reading-card-Zw5tepUI-estate-604385b92ee0-8b145761.js",
+    "reading-to-workspace-CsVd013L.js": "reading-to-workspace-CsVd013L-estate-604385b92ee0-a38386f1.js",
+    "record-book-Ccz7Zfbh.js": "record-book-Ccz7Zfbh-estate-604385b92ee0-edd7d5dd.js",
+    "record-context-kBZvbenw.js": "record-context-kBZvbenw-estate-604385b92ee0-c45339e4.js",
+    "records-Bs0r1Zxl.js": "records-Bs0r1Zxl-estate-604385b92ee0-50ddf687.js",
+    "reel-panel--EKUzI8s.js": "reel-panel--EKUzI8s-estate-604385b92ee0-9a32d803.js",
+    "reference-drawer-oykafIVj.js": "reference-drawer-oykafIVj-estate-604385b92ee0-3000aa18.js",
+    "registry-BIbbqJlY.js": "registry-BIbbqJlY-estate-604385b92ee0-75f7784f.js",
+    "relation-candidates-d0fa0c0ab7be.js": "relation-candidates-d0fa0c0ab7be.js",
+    "remind-DgLsne2K.js": "remind-DgLsne2K-estate-604385b92ee0-8ade64c2.js",
+    "room-DXBbTkzY.js": "room-DXBbTkzY-estate-604385b92ee0-f382d3f0.js",
+    "runner-BMtiEd8V.js": "runner-BMtiEd8V-estate-604385b92ee0-07f9b476.js",
+    "schedule-card-xTrYDrET.js": "schedule-card-xTrYDrET-estate-604385b92ee0-cb1d3d81.js",
+    "scores-BWZMT0SW.js": "scores-BWZMT0SW-estate-604385b92ee0-f6efc917.js",
+    "search-text-BIO0UOn4.js": "search-text-BIO0UOn4-estate-604385b92ee0-e9d00041.js",
+    "seasonal-art-BmZzcKkS.js": "seasonal-art-BmZzcKkS-estate-604385b92ee0-7a628e31.js",
+    "select-Cymtx173.js": "select-Cymtx173-estate-604385b92ee0-1ef46214.js",
+    "selection-bar-Blvpz13m.js": "selection-bar-Blvpz13m-estate-604385b92ee0-df082a43.js",
+    "service-BImGMSIu.js": "service-BImGMSIu-estate-604385b92ee0-04d7e0a1.js",
+    "settings-awake-C1sKTgfj.js": "settings-awake-C1sKTgfj-estate-604385b92ee0-034e0c69.js",
+    "settings-door-CIKltU11.js": "settings-door-CIKltU11-estate-604385b92ee0-77c6eac0.js",
+    "settings-geo-B-Z1I0jF.js": "settings-geo-B-Z1I0jF-estate-604385b92ee0-df7bc1d0.js",
+    "settings-glass-By434806.js": "settings-glass-By434806-estate-604385b92ee0-a1d62d28.js",
+    "settings-notify-BB1c0f5a.js": "settings-notify-BB1c0f5a-estate-604385b92ee0-a0508301.js",
+    "shelf-DEpSHJPb.js": "shelf-DEpSHJPb-estate-604385b92ee0-240cd4b5.js",
+    "shell-extras-BkCc4Lel.js": "shell-extras-BkCc4Lel-estate-604385b92ee0-9ae0eac6.js",
+    "shell-ops-Co0qxk4g.js": "shell-ops-Co0qxk4g-estate-604385b92ee0-03fdc737.js",
+    "shell-tools-BMr7BNcb.js": "shell-tools-BMr7BNcb-estate-604385b92ee0-0bfacb53.js",
+    "skipped-files-BK86LB8A.js": "skipped-files-BK86LB8A-estate-604385b92ee0-e0303611.js",
+    "speech-controls-B-qqd0bX.js": "speech-controls-B-qqd0bX-estate-604385b92ee0-abd856ff.js",
+    "speech-prefs-DPQqnMhu.js": "speech-prefs-DPQqnMhu-estate-604385b92ee0-31ce13b9.js",
+    "storage-DWLAH0yr.js": "storage-DWLAH0yr-estate-604385b92ee0-bef7fee9.js",
+    "store-DGvpHu4I.js": "store-DGvpHu4I-estate-604385b92ee0-9cb4730d.js",
+    "strings-BupVBUcZ.js": "strings-BupVBUcZ-estate-604385b92ee0-863ed9c9.js",
+    "study-course-DgyGUCQz.js": "study-course-DgyGUCQz-estate-604385b92ee0-71cf71b8.js",
+    "study-data-BRzAHNCk.js": "study-data-BRzAHNCk-estate-604385b92ee0-be3e10c7.js",
+    "study-home-PwZ5bx5K.js": "study-home-PwZ5bx5K-estate-604385b92ee0-7ef1babf.js",
+    "syllabus-card-RrhmoB0Z.js": "syllabus-card-RrhmoB0Z-estate-604385b92ee0-f9b3e56e.js",
+    "sync-panel-DEE5Z2KC.js": "sync-panel-DEE5Z2KC-estate-604385b92ee0-4ef4fc55.js",
+    "sync-switch-hdoX2uGt.js": "sync-switch-hdoX2uGt-estate-604385b92ee0-13818172.js",
+    "tab-lease-banner-BVHT4eJN.js": "tab-lease-banner-BVHT4eJN-estate-604385b92ee0-336efcb7.js",
+    "task-status-BhLh3d_V.js": "task-status-BhLh3d_V-estate-604385b92ee0-464e1d13.js",
+    "taught-DBQekPhq.js": "taught-DBQekPhq-estate-604385b92ee0-5ae046c8.js",
+    "tea-brewing-Cc3FjgoC.js": "tea-brewing-Cc3FjgoC-estate-604385b92ee0-17bb8d97.js",
+    "tea-chess-D5ubt1CB.js": "tea-chess-D5ubt1CB-estate-604385b92ee0-dc6d30e2.js",
+    "tea-go-CQh--C2a.js": "tea-go-CQh--C2a-estate-604385b92ee0-88050546.js",
+    "tea-konpira-gwrMGR7u.js": "tea-konpira-gwrMGR7u-estate-604385b92ee0-70d87947.js",
+    "tea-matcha-DJYkF9Kf.js": "tea-matcha-DJYkF9Kf-estate-604385b92ee0-e93b965e.js",
+    "tea-seal-DrpzND51.js": "tea-seal-DrpzND51-estate-604385b92ee0-c5a63e4c.js",
+    "tensor-card-CEHNOVdB.js": "tensor-card-CEHNOVdB-estate-604385b92ee0-a5e0362f.js",
+    "text-projection-CveknlWj.js": "text-projection-CveknlWj-estate-604385b92ee0-b5e24280.js",
+    "today-DZQxRqsM.js": "today-DZQxRqsM-estate-604385b92ee0-68cbe67f.js",
+    "together-P16DOAXc.js": "together-P16DOAXc-estate-604385b92ee0-f58507b0.js",
+    "toggle-CgvVZg9I.js": "toggle-CgvVZg9I-estate-604385b92ee0-59c00d95.js",
+    "token-cost-card-SJOJfoOL.js": "token-cost-card-SJOJfoOL-estate-604385b92ee0-bc7abcc4.js",
+    "tool-chip-CKrhdFnq.js": "tool-chip-CKrhdFnq-estate-604385b92ee0-f7138ca6.js",
+    "tool-lang-CNQIEnKi.js": "tool-lang-CNQIEnKi-estate-604385b92ee0-627a8c21.js",
+    "tools-IFhAWHqO.js": "tools-IFhAWHqO-estate-604385b92ee0-7750fc5b.js",
+    "travel-pack-DN3MS5-T.js": "travel-pack-DN3MS5-T-estate-604385b92ee0-161aaa47.js",
+    "units-card-CGOd9xjI.js": "units-card-CGOd9xjI-estate-604385b92ee0-4105611c.js",
+    "use-game-lifecycle-CSqRLeh8.js": "use-game-lifecycle-CSqRLeh8-estate-604385b92ee0-45008780.js",
+    "use-local-state-Dso4RoOi.js": "use-local-state-Dso4RoOi-estate-604385b92ee0-efca6b86.js",
+    "use-wake-lock-DKhPSFCm.js": "use-wake-lock-DKhPSFCm-estate-604385b92ee0-313711fb.js",
+    "use-workspace-palette-DiQPc4nE.js": "use-workspace-palette-DiQPc4nE-estate-604385b92ee0-08bc40f2.js",
+    "view-config-DANggktm.js": "view-config-DANggktm-estate-604385b92ee0-0db0652a.js",
+    "vram-card-BOKVocIf.js": "vram-card-BOKVocIf-estate-604385b92ee0-5f198644.js",
+    "wake-lock-0T61tT6s.js": "wake-lock-0T61tT6s-estate-604385b92ee0-81b74311.js",
+    "wallpaper-BH8GTspX.js": "wallpaper-BH8GTspX-estate-604385b92ee0-fb17abc3.js",
+    "wallpaper-catalog-DAGJdOgT.js": "wallpaper-catalog-DAGJdOgT-estate-604385b92ee0-b3e402ce.js",
+    "webllm-provider-BeaLdq3m.js": "webllm-provider-BeaLdq3m-estate-604385b92ee0-48673ad4.js",
+    "windchime-garden-DRvchVed.js": "windchime-garden-DRvchVed-estate-604385b92ee0-3771d9e5.js",
+    "workspace-db-Bl_sbHub.js": "workspace-db-Bl_sbHub-estate-604385b92ee0-30aae5d2.js",
+    "workspace-home-DYQE6ZeW.js": "workspace-home-DYQE6ZeW-estate-604385b92ee0-4a6725be.js",
+    "workspace-language-CfLNa6VS.js": "workspace-language-CfLNa6VS-estate-604385b92ee0-b13f7f78.js",
+    "workspace-navigation-rail-BkGeAopI.js": "workspace-navigation-rail-BkGeAopI-estate-604385b92ee0-0e7414eb.js",
+    "workspace-palette-settings-BaRPgLtE.js": "workspace-palette-settings-BaRPgLtE-estate-604385b92ee0-8cd0dcbc.js",
+    "workspace-record-panel-DA9dWy_A.js": "workspace-record-panel-DA9dWy_A-estate-604385b92ee0-78eb8ba3.js",
+    "workspace-search-access-BZB1bqMo.js": "workspace-search-access-BZB1bqMo-estate-604385b92ee0-9a9a2429.js",
+    "workspace-storage-CGVbbuQy.js": "workspace-storage-CGVbbuQy-estate-604385b92ee0-43a41eee.js",
+    "workspace-task-writes-CGBuBP9e.js": "workspace-task-writes-CGBuBP9e-estate-604385b92ee0-9177b0fb.js",
+    "workspace-view-CA-IMbgG.js": "workspace-view-CA-IMbgG-estate-604385b92ee0-7ac80757.js"
+  },
+  "files": [
+    {
+      "source": "activation-card-BLeWl-T5.js",
+      "output": "activation-card-BLeWl-T5-estate-604385b92ee0-d13bb880.js",
+      "originalSHA256": "d13bb880f2efa4fdf3415adb5ca24c0b7ee1b8684f3a82918faf91c0593f43e4",
+      "semanticFix": false,
+      "canonicalSHA256": "d13bb880f2efa4fdf3415adb5ca24c0b7ee1b8684f3a82918faf91c0593f43e4",
+      "outputSHA256": "c589f4f2360208025c82e6dce0c660566703b12552538c377bf78ad03e0e9d0e",
+      "bytes": 4257
+    },
+    {
+      "source": "add-deadline-BBnhS6hm.js",
+      "output": "add-deadline-BBnhS6hm-estate-604385b92ee0-263be67d.js",
+      "originalSHA256": "263be67dac273a3ac9a20514b82f5bbbe51971c5896e677422b2f47ebf0151ad",
+      "semanticFix": false,
+      "canonicalSHA256": "263be67dac273a3ac9a20514b82f5bbbe51971c5896e677422b2f47ebf0151ad",
+      "outputSHA256": "0e6451416dbc88e583361e99d1c2aa31092b095bcc58839e930dc9ce7222c534",
+      "bytes": 1652
+    },
+    {
+      "source": "ai-autofill-XZVPm_5C.js",
+      "output": "ai-autofill-XZVPm_5C-estate-604385b92ee0-d2ac558b.js",
+      "originalSHA256": "d2ac558b1264db14d41a2c56a8f521429cbd922e1dcb1a53efc7542e4a2990fe",
+      "semanticFix": false,
+      "canonicalSHA256": "d2ac558b1264db14d41a2c56a8f521429cbd922e1dcb1a53efc7542e4a2990fe",
+      "outputSHA256": "aa32d7c9d38e02a2c2868357208fb402e2f1cc5731b969ca3d3e53f0d0cf25e1",
+      "bytes": 121
+    },
+    {
+      "source": "ai-local-D8HAw0mz.js",
+      "output": "ai-local-D8HAw0mz-estate-604385b92ee0-94f8541a.js",
+      "originalSHA256": "94f8541abea25f0b03f59e725bfef780a4e8331acf8dd20c30f9bd4f7c04d4da",
+      "semanticFix": false,
+      "canonicalSHA256": "94f8541abea25f0b03f59e725bfef780a4e8331acf8dd20c30f9bd4f7c04d4da",
+      "outputSHA256": "ab57bc0c6c2ad92154da14911c2daa91f87877350f29e8476ef7515384a4a329",
+      "bytes": 53003
+    },
+    {
+      "source": "ai-panel-C49GPxXX.js",
+      "output": "ai-panel-C49GPxXX-estate-604385b92ee0-769bc343.js",
+      "originalSHA256": "769bc343336b41cfd5f4978ae1aeec268a5082bfc8d12df1c67416d1019c4f2a",
+      "semanticFix": false,
+      "canonicalSHA256": "769bc343336b41cfd5f4978ae1aeec268a5082bfc8d12df1c67416d1019c4f2a",
+      "outputSHA256": "d7c1522164b62c6dc2ff3848fe4a33ab8268030bf47e9b2fddb3f13b82531315",
+      "bytes": 39159
+    },
+    {
+      "source": "answer-ckaAIRyq.js",
+      "output": "answer-ckaAIRyq-estate-604385b92ee0-8a348b67.js",
+      "originalSHA256": "8a348b6781fe1df0f23df9b1c0b0cc03631a7f1e5ab6576089b4c4c9b5c7045a",
+      "semanticFix": false,
+      "canonicalSHA256": "8a348b6781fe1df0f23df9b1c0b0cc03631a7f1e5ab6576089b4c4c9b5c7045a",
+      "outputSHA256": "a56aae524ff0bf2e267dcb1ffa956edfdc4f1e410d71dea33506664f4950ffe7",
+      "bytes": 708657
+    },
+    {
+      "source": "apply-controls-BQnu30RE.js",
+      "output": "apply-controls-BQnu30RE-estate-604385b92ee0-1f88e5d9.js",
+      "originalSHA256": "1f88e5d9957ef4d47d8545c8fed55b48094f3213163d04bd30762460605bb1cd",
+      "semanticFix": false,
+      "canonicalSHA256": "1f88e5d9957ef4d47d8545c8fed55b48094f3213163d04bd30762460605bb1cd",
+      "outputSHA256": "f6e05973d6e779aa3728b2447fe00bbe5c7d010d9eeb88c7e9ab16c191a4abe7",
+      "bytes": 8224
+    },
+    {
+      "source": "ask-notes-BPFUz7aJ.js",
+      "output": "ask-notes-BPFUz7aJ-estate-604385b92ee0-c76fde88.js",
+      "originalSHA256": "c76fde88107eb53d0a635dfdf249550e2f4db835ecdf4f832bb861f111a2648f",
+      "semanticFix": false,
+      "canonicalSHA256": "c76fde88107eb53d0a635dfdf249550e2f4db835ecdf4f832bb861f111a2648f",
+      "outputSHA256": "932072ee2a998b248c1051029c99d9a7858fa12b2420c7438d89f5dde52b5012",
+      "bytes": 9410
+    },
+    {
+      "source": "asset-browser-CoYuI1fC.js",
+      "output": "asset-browser-CoYuI1fC-estate-604385b92ee0-7de79ebc.js",
+      "originalSHA256": "7de79ebcb2f35fe544c3d33787d411a5b3cc727fe2ea7c0a2a86e6aba890d4cd",
+      "semanticFix": false,
+      "canonicalSHA256": "7de79ebcb2f35fe544c3d33787d411a5b3cc727fe2ea7c0a2a86e6aba890d4cd",
+      "outputSHA256": "02ede771e2424f472680fb706b5c5bfd45f0164c4d17410a00eebee34ab88c94",
+      "bytes": 2882
+    },
+    {
+      "source": "asset-copy-DYaZSj7u.js",
+      "output": "asset-copy-DYaZSj7u-estate-604385b92ee0-87a1e173.js",
+      "originalSHA256": "87a1e173cce100cdf9d3a6b3ed04ff2e4b8d94e0a547c1d11b99777b5dea8507",
+      "semanticFix": false,
+      "canonicalSHA256": "87a1e173cce100cdf9d3a6b3ed04ff2e4b8d94e0a547c1d11b99777b5dea8507",
+      "outputSHA256": "e496fd6ddf127bb53f5fbc07ed70463a30e894f402a7645fe6f1cf7a2b5bc2bd",
+      "bytes": 4012
+    },
+    {
+      "source": "asset-preview-CRWOAhUo.js",
+      "output": "asset-preview-CRWOAhUo-estate-604385b92ee0-a7640686.js",
+      "originalSHA256": "a7640686852858899061484b6b9a0dbb73b9c2202bf9f0a808dcf3965581139a",
+      "semanticFix": false,
+      "canonicalSHA256": "a7640686852858899061484b6b9a0dbb73b9c2202bf9f0a808dcf3965581139a",
+      "outputSHA256": "86c0bc78e80e62b4265983a5ec96212ce61dae971e802a2cbfeead8f9b63be7b",
+      "bytes": 2015
+    },
+    {
+      "source": "automations-Cw3AtOG3.js",
+      "output": "automations-Cw3AtOG3-estate-604385b92ee0-c2230a2f.js",
+      "originalSHA256": "c2230a2fdd8068b0d2e5b58bbaa9ff266c1d115ea4f6a7433534686e6deeca52",
+      "semanticFix": false,
+      "canonicalSHA256": "c2230a2fdd8068b0d2e5b58bbaa9ff266c1d115ea4f6a7433534686e6deeca52",
+      "outputSHA256": "ba581873eb6bea27d4a9bf77f450070b838ae45aeaa6bfd1c55da47232f90001",
+      "bytes": 15576
+    },
+    {
+      "source": "automations-DUMxJ3yx.js",
+      "output": "automations-DUMxJ3yx-estate-604385b92ee0-55956d7a.js",
+      "originalSHA256": "55956d7a177f8e9fdd71e79b7cde50c42663c2bba5970b1cf1797e3e8904d68d",
+      "semanticFix": false,
+      "canonicalSHA256": "55956d7a177f8e9fdd71e79b7cde50c42663c2bba5970b1cf1797e3e8904d68d",
+      "outputSHA256": "45b002b8e38264b6e1d777209009654a8edb4911c512b8a71bb6bb8d8d0617aa",
+      "bytes": 11568
+    },
+    {
+      "source": "ayaka-room-ClSg7_xw.js",
+      "output": "ayaka-room-ClSg7_xw-estate-604385b92ee0-15edad5d.js",
+      "originalSHA256": "15edad5d117cebeaeb1f65547a6217c2cb401ed8442221f43dd346fab776b27b",
+      "semanticFix": false,
+      "canonicalSHA256": "15edad5d117cebeaeb1f65547a6217c2cb401ed8442221f43dd346fab776b27b",
+      "outputSHA256": "94a4344f56d4feafd4861cc5baff11c06b41c922c35c964776c13f12f151ab82",
+      "bytes": 48855
+    },
+    {
+      "source": "backup-card-Dsml3uJH.js",
+      "output": "backup-card-Dsml3uJH-estate-604385b92ee0-47d18f0f.js",
+      "originalSHA256": "47d18f0fc91773c9c910fcca589d2608f482bb57e16b78ea6ed6e91731e57d30",
+      "semanticFix": false,
+      "canonicalSHA256": "47d18f0fc91773c9c910fcca589d2608f482bb57e16b78ea6ed6e91731e57d30",
+      "outputSHA256": "70d4a70fa77d0689163e772dfaddc3bb9010588f3ab4cb6f99f59e92bcd512ec",
+      "bytes": 29076
+    },
+    {
+      "source": "backup-folder-9icBXPib.js",
+      "output": "backup-folder-9icBXPib-estate-604385b92ee0-7b59dd78.js",
+      "originalSHA256": "3ec599bc130e9ab69bd15efa80cb85c0180c85033f832a1f92d0b23451b2fbde",
+      "semanticFix": true,
+      "canonicalSHA256": "7b59dd78022e089daf25b83dd7d5fa3271bbe917908c34aca995a74ea49cee0c",
+      "outputSHA256": "39115ab7c534c412846d8f9ff4ebe552227a776a25f93ae133c0e0d2ca8572e0",
+      "bytes": 5291
+    },
+    {
+      "source": "backup-ring-DwZ9mYTj.js",
+      "output": "backup-ring-DwZ9mYTj-estate-604385b92ee0-7cf5b18e.js",
+      "originalSHA256": "a18db2a46be96c85cc8a7f827f51185a25d4d2b3074f4347b0492586d4d7bd81",
+      "semanticFix": true,
+      "canonicalSHA256": "7cf5b18e72d83afd569bbd6b6e8df83c491c7d67c421cdc84320a5005f42dce1",
+      "outputSHA256": "7efac614bb466fcdf8dd798895e6b5c93230eb6c40a3ff354eace288ef8bc672",
+      "bytes": 2651
+    },
+    {
+      "source": "bayes-card-BFJkNEO6.js",
+      "output": "bayes-card-BFJkNEO6-estate-604385b92ee0-3082f695.js",
+      "originalSHA256": "3082f6951fdfedaf7599e6ffde0953b4e9fbaa76d55537c4a1c38920cf0f104e",
+      "semanticFix": false,
+      "canonicalSHA256": "3082f6951fdfedaf7599e6ffde0953b4e9fbaa76d55537c4a1c38920cf0f104e",
+      "outputSHA256": "5dec0bb4fac78ad3cb822a4d114ee6af82f7d09e495ad62c33fc307dbf5c98fe",
+      "bytes": 3530
+    },
+    {
+      "source": "bible-reader-D6LAQo1t.js",
+      "output": "bible-reader-D6LAQo1t-estate-604385b92ee0-cd8e04c1.js",
+      "originalSHA256": "cd8e04c19b1fa381a8e1d5385f850256d4cbc61a592f879d594e6903126a4275",
+      "semanticFix": false,
+      "canonicalSHA256": "cd8e04c19b1fa381a8e1d5385f850256d4cbc61a592f879d594e6903126a4275",
+      "outputSHA256": "0e4fcdf7654906d57087ad8c34ede716ef9ed3ef8e4b445d4acb5ca8e8a6bee1",
+      "bytes": 48617
+    },
+    {
+      "source": "calendar-view-CiFRLk1S.js",
+      "output": "calendar-view-CiFRLk1S-estate-604385b92ee0-ee2834b1.js",
+      "originalSHA256": "ee2834b163ac3d7fe816a3bc646213a04e4a08b862e30731acb823ebbf301c05",
+      "semanticFix": false,
+      "canonicalSHA256": "ee2834b163ac3d7fe816a3bc646213a04e4a08b862e30731acb823ebbf301c05",
+      "outputSHA256": "1db0807dd9ad8b7fb0ad1d71047ebbbe4f1a51f2343744178f175d63d1457cd5",
+      "bytes": 25691
+    },
+    {
+      "source": "capture-to-workspace-BbFJBo-1.js",
+      "output": "capture-to-workspace-BbFJBo-1-estate-604385b92ee0-a636bdfd.js",
+      "originalSHA256": "a636bdfde8cc308b0547dd33b1bbf6ba215d0671a11ca3ff8e63a4ff3a57e5cf",
+      "semanticFix": false,
+      "canonicalSHA256": "a636bdfde8cc308b0547dd33b1bbf6ba215d0671a11ca3ff8e63a4ff3a57e5cf",
+      "outputSHA256": "4efaa214aaa0b3c1dd482a415636d0447da7f17c485df7def48c4b074b02ff92",
+      "bytes": 986
+    },
+    {
+      "source": "chess-go-4uXZJd1s.js",
+      "output": "chess-go-4uXZJd1s-estate-604385b92ee0-aa74a207.js",
+      "originalSHA256": "aa74a207c8060ca94ddfb9fe82f223fb9ad0df8a9b40521325731f67025fa6ee",
+      "semanticFix": false,
+      "canonicalSHA256": "aa74a207c8060ca94ddfb9fe82f223fb9ad0df8a9b40521325731f67025fa6ee",
+      "outputSHA256": "93a015dd733bcc7c7f76b64cc5afb62ce3693bc1335ea7ef1454d21a13df2735",
+      "bytes": 2127
+    },
+    {
+      "source": "cloud-cover-pYSEVGBa.js",
+      "output": "cloud-cover-pYSEVGBa-estate-604385b92ee0-8c772555.js",
+      "originalSHA256": "8c772555457c40da636b86e59ca4f5ccedafa2da15162274c6322d830b360522",
+      "semanticFix": false,
+      "canonicalSHA256": "8c772555457c40da636b86e59ca4f5ccedafa2da15162274c6322d830b360522",
+      "outputSHA256": "bc983797ee2dfc278a89a2c4b3ac5157c933ceb515c7b58285c9bdcf7c2e91d3",
+      "bytes": 5478
+    },
+    {
+      "source": "code-fx-73xjFJ6L.js",
+      "output": "code-fx-73xjFJ6L-estate-604385b92ee0-6c78a65c.js",
+      "originalSHA256": "6c78a65cb6de04d6e2ddc0840008fa58ef404f51efac457ce9bba9942a24b857",
+      "semanticFix": false,
+      "canonicalSHA256": "6c78a65cb6de04d6e2ddc0840008fa58ef404f51efac457ce9bba9942a24b857",
+      "outputSHA256": "214512ea7218d4142d1fb6f21ba22cc0f3408721d66cddd265eb063bb29168d0",
+      "bytes": 46984
+    },
+    {
+      "source": "command-palette-D3_cMSmR.js",
+      "output": "command-palette-D3_cMSmR-estate-604385b92ee0-354b6a46.js",
+      "originalSHA256": "354b6a46a289750dfa9d3148bc6dcb301c636b482a9eb8f18dfe5b098940b597",
+      "semanticFix": false,
+      "canonicalSHA256": "354b6a46a289750dfa9d3148bc6dcb301c636b482a9eb8f18dfe5b098940b597",
+      "outputSHA256": "ed12fcd401356efbbc888be785b3f98c3b4120816b34b1ce0d35ac8da6db7382",
+      "bytes": 18621
+    },
+    {
+      "source": "complexity-card-C1SV73y_.js",
+      "output": "complexity-card-C1SV73y_-estate-604385b92ee0-b7f569d6.js",
+      "originalSHA256": "b7f569d66b7e81e93e6968b54ff063803aaf0b1c24c1abb1f7913df891a371e3",
+      "semanticFix": false,
+      "canonicalSHA256": "b7f569d66b7e81e93e6968b54ff063803aaf0b1c24c1abb1f7913df891a371e3",
+      "outputSHA256": "a552ce52813b413c3c49fba475f62fb1c0a629deac9ba1379234a749413f0d96",
+      "bytes": 2918
+    },
+    {
+      "source": "continue-BsClau5x.js",
+      "output": "continue-BsClau5x-estate-604385b92ee0-afd16a88.js",
+      "originalSHA256": "afd16a88059563ba3893ee8c319c1921efcb66c209732eee287e9ce5dde5b51e",
+      "semanticFix": false,
+      "canonicalSHA256": "afd16a88059563ba3893ee8c319c1921efcb66c209732eee287e9ce5dde5b51e",
+      "outputSHA256": "e9b1936e1e11f1e22575e42af3f2cc2e37bc248aae403cf2b7662d8252ed2c4c",
+      "bytes": 3365
+    },
+    {
+      "source": "continue-card-CQzPp3YN.js",
+      "output": "continue-card-CQzPp3YN-estate-604385b92ee0-4f74ba3a.js",
+      "originalSHA256": "4f74ba3a5a7394842debebfb17649e1b018da9b30f0946d4b2b000d36c5b3ad1",
+      "semanticFix": false,
+      "canonicalSHA256": "4f74ba3a5a7394842debebfb17649e1b018da9b30f0946d4b2b000d36c5b3ad1",
+      "outputSHA256": "0ee8d3a23b8b661df9a9a72774c2cfa8b7a4c2296e8eef56cac3308060f20570",
+      "bytes": 17385
+    },
+    {
+      "source": "countdown-card-uWHaTZdh.js",
+      "output": "countdown-card-uWHaTZdh-estate-604385b92ee0-8b370442.js",
+      "originalSHA256": "8b3704426a0935abcbbb0a2fc5a52a20dd51fe36b18f50a913241a7d476f297e",
+      "semanticFix": false,
+      "canonicalSHA256": "8b3704426a0935abcbbb0a2fc5a52a20dd51fe36b18f50a913241a7d476f297e",
+      "outputSHA256": "7c085520e5b14e77e87b8a12facd497e59d73ecc4d2a3aaac34905009250c1fb",
+      "bytes": 11659
+    },
+    {
+      "source": "courtyard-BnX_zMGo.js",
+      "output": "courtyard-BnX_zMGo-estate-604385b92ee0-9304de2d.js",
+      "originalSHA256": "9304de2d56225d251f3b6ebead945bc66bd449fe4f7465fdda8c8c0ae0e14c81",
+      "semanticFix": false,
+      "canonicalSHA256": "9304de2d56225d251f3b6ebead945bc66bd449fe4f7465fdda8c8c0ae0e14c81",
+      "outputSHA256": "7e2a9cfc45015a8c0496c2beebafa91be34bf02dd8235a1b57e00d855f9c3bd9",
+      "bytes": 81033
+    },
+    {
+      "source": "deck-CChPW9O0.js",
+      "output": "deck-CChPW9O0-estate-604385b92ee0-93d8a07e.js",
+      "originalSHA256": "93d8a07e06a17869ac1a35cdcfb2fd52d179b86b748f4b8fbc154be4eaa01180",
+      "semanticFix": false,
+      "canonicalSHA256": "93d8a07e06a17869ac1a35cdcfb2fd52d179b86b748f4b8fbc154be4eaa01180",
+      "outputSHA256": "eb5852ce49c66ff7f222dd4b3810973877a90a324159a43dc8b928376215694e",
+      "bytes": 3926
+    },
+    {
+      "source": "dex-CErwh9AY.js",
+      "output": "dex-CErwh9AY-estate-604385b92ee0-460a7e57.js",
+      "originalSHA256": "460a7e5744d531922b286607b00bab554a023a3f8a8c4cfffdf2b9c4a822ac2b",
+      "semanticFix": false,
+      "canonicalSHA256": "460a7e5744d531922b286607b00bab554a023a3f8a8c4cfffdf2b9c4a822ac2b",
+      "outputSHA256": "511fdf94f791f5534ca442b38217d86a28ae2020f22cb619cb08d786b38ae2a5",
+      "bytes": 88
+    },
+    {
+      "source": "diagnostics-E4xH3aPX.js",
+      "output": "diagnostics-E4xH3aPX-estate-604385b92ee0-20463fd0.js",
+      "originalSHA256": "20463fd079cf81128647cab650c66dc1a52bb938bbde407d1b1b524586055828",
+      "semanticFix": false,
+      "canonicalSHA256": "20463fd079cf81128647cab650c66dc1a52bb938bbde407d1b1b524586055828",
+      "outputSHA256": "fdad34930239ed33217b4bbfeaddbb0882ba42561f401968290abf96f4cb3609",
+      "bytes": 1555
+    },
+    {
+      "source": "draft-tasks-card-BbPtdlvx.js",
+      "output": "draft-tasks-card-BbPtdlvx-estate-604385b92ee0-2c2cb888.js",
+      "originalSHA256": "2c2cb8885122cbc8a70749a86f0dfdaeaea48d58c28fbc25849145d097ddcc9d",
+      "semanticFix": false,
+      "canonicalSHA256": "2c2cb8885122cbc8a70749a86f0dfdaeaea48d58c28fbc25849145d097ddcc9d",
+      "outputSHA256": "4f6bb069cf263ce4e61e2af6d3593a15cd2298e8fb52fb18230366974c7cfa32",
+      "bytes": 7885
+    },
+    {
+      "source": "draft-ui-CpwT4brq.js",
+      "output": "draft-ui-CpwT4brq-estate-604385b92ee0-9329096c.js",
+      "originalSHA256": "9329096cdf5fffceeea7c81bdd3dce56071df46e394ee067094b7c63710037f7",
+      "semanticFix": false,
+      "canonicalSHA256": "9329096cdf5fffceeea7c81bdd3dce56071df46e394ee067094b7c63710037f7",
+      "outputSHA256": "2e0d8d19948df1dabe463c4cf5347332ec7e1c578fcaebeac2c7b6e401a2afc5",
+      "bytes": 2058
+    },
+    {
+      "source": "editor-DwMXSm7P.js",
+      "output": "editor-DwMXSm7P-estate-604385b92ee0-813c5fb9.js",
+      "originalSHA256": "813c5fb9b57c2ee0ca768655aa4eb048760eb20196f011113379d674c79671bc",
+      "semanticFix": false,
+      "canonicalSHA256": "813c5fb9b57c2ee0ca768655aa4eb048760eb20196f011113379d674c79671bc",
+      "outputSHA256": "10265fd75b47b8b1dc8e1972f1f5c6fe8f4b834f2a870580b44d218ba2cffa7a",
+      "bytes": 94
+    },
+    {
+      "source": "error-ledger-yOFQ1y41.js",
+      "output": "error-ledger-yOFQ1y41-estate-604385b92ee0-caa72528.js",
+      "originalSHA256": "caa72528b1257a42d4a6519cd9a11b5f7904a571702088adf75bad819cf4c97e",
+      "semanticFix": false,
+      "canonicalSHA256": "caa72528b1257a42d4a6519cd9a11b5f7904a571702088adf75bad819cf4c97e",
+      "outputSHA256": "edde9fce30bbddd5b2dadf2300978b5212fe4047218f08216b03cf86602e587f",
+      "bytes": 1151
+    },
+    {
+      "source": "error-net-Bl9U0xKh.js",
+      "output": "error-net-Bl9U0xKh-estate-604385b92ee0-b2938e5f.js",
+      "originalSHA256": "b2938e5f5f976e7a6801fd084cac8a2755d4d26f49860a76470834b8ad83a374",
+      "semanticFix": false,
+      "canonicalSHA256": "b2938e5f5f976e7a6801fd084cac8a2755d4d26f49860a76470834b8ad83a374",
+      "outputSHA256": "1118d4111fb908bd7995d2ee4fdc1fa9710f146587d9464e7561ce440f248c5d",
+      "bytes": 3612
+    },
+    {
+      "source": "estate-assistant-Cqy0D996.js",
+      "output": "estate-assistant-Cqy0D996-estate-604385b92ee0-00c8adbf.js",
+      "originalSHA256": "00c8adbf3d24447deb3bc38f8f7d4f4dcf41bdcda626100557e60ff9927af53c",
+      "semanticFix": false,
+      "canonicalSHA256": "00c8adbf3d24447deb3bc38f8f7d4f4dcf41bdcda626100557e60ff9927af53c",
+      "outputSHA256": "caacfe0dee0d813831f7777fca2423763cf00ad7d8e868075d4c8e72a9484140",
+      "bytes": 57392
+    },
+    {
+      "source": "estate-credits-B-HjlycB.js",
+      "output": "estate-credits-B-HjlycB-estate-604385b92ee0-86609c3d.js",
+      "originalSHA256": "86609c3d632cdb8b77f248a02e4ac0a3d66bb24e4e71a81bb0c0cea334412b30",
+      "semanticFix": false,
+      "canonicalSHA256": "86609c3d632cdb8b77f248a02e4ac0a3d66bb24e4e71a81bb0c0cea334412b30",
+      "outputSHA256": "e5385e04e7807a197f368b0935cf0e02bdeda53031d40b0edaeb599a0ce5e913",
+      "bytes": 6037
+    },
+    {
+      "source": "estate-map-C5JX19HX.js",
+      "output": "estate-map-C5JX19HX-estate-604385b92ee0-1e0876a0.js",
+      "originalSHA256": "1e0876a0c618a189f799ac25a1036b178f8aa241562e59d91fed78b14547c33b",
+      "semanticFix": false,
+      "canonicalSHA256": "1e0876a0c618a189f799ac25a1036b178f8aa241562e59d91fed78b14547c33b",
+      "outputSHA256": "cee8cd62d29e00af3f430038b7968b0b6ee32ed69889a6e50b7c2704233ee668",
+      "bytes": 18692
+    },
+    {
+      "source": "estate-map-Cxg9B-3j.js",
+      "output": "estate-map-Cxg9B-3j-estate-604385b92ee0-af7a553d.js",
+      "originalSHA256": "af7a553d027c527c4923510deb0bdc66cc9a98ede648d94fc90ed08e05ef0391",
+      "semanticFix": false,
+      "canonicalSHA256": "af7a553d027c527c4923510deb0bdc66cc9a98ede648d94fc90ed08e05ef0391",
+      "outputSHA256": "c24879a635e7927bca9b5b9fb54dfb8616778cf6c6dd7f83010799140d9a9173",
+      "bytes": 20865
+    },
+    {
+      "source": "estate-painting-BoDwJozI.js",
+      "output": "estate-painting-BoDwJozI-estate-604385b92ee0-201995c1.js",
+      "originalSHA256": "201995c113689f6c51de25073c4e34e25763d73bab5443e807b8b0cdc937d5bb",
+      "semanticFix": false,
+      "canonicalSHA256": "201995c113689f6c51de25073c4e34e25763d73bab5443e807b8b0cdc937d5bb",
+      "outputSHA256": "e1bd78c5441432b9085110e056ea8339977443dd20ff89ded11adf46ef38e451",
+      "bytes": 14750
+    },
+    {
+      "source": "estate-restore-9873Tsn_.js",
+      "output": "estate-restore-9873Tsn_-estate-604385b92ee0-54b60e60.js",
+      "originalSHA256": "54b60e60b4806d3cb818dde62ee47ff60253c8afee60ece8707e9089979af24e",
+      "semanticFix": false,
+      "canonicalSHA256": "54b60e60b4806d3cb818dde62ee47ff60253c8afee60ece8707e9089979af24e",
+      "outputSHA256": "7dd5f8425a886404eb8970ceda534ed75c7c7b53c765236468816a5a1b72ebe5",
+      "bytes": 9585
+    },
+    {
+      "source": "estate-scenery-cFJPeyGx.js",
+      "output": "estate-scenery-cFJPeyGx-estate-604385b92ee0-3b04ee12.js",
+      "originalSHA256": "3b04ee12ba98f7eb7feaa205924d3caf74806595af8c80f9ccb9730cd897e253",
+      "semanticFix": false,
+      "canonicalSHA256": "3b04ee12ba98f7eb7feaa205924d3caf74806595af8c80f9ccb9730cd897e253",
+      "outputSHA256": "39d6877359a1a0c4156a738d421fd7e85dbd50533c5bf98d93c27461477936f1",
+      "bytes": 514
+    },
+    {
+      "source": "estate-settings-BBlP-ZIO.js",
+      "output": "estate-settings-BBlP-ZIO-estate-604385b92ee0-83515443.js",
+      "originalSHA256": "83515443ab4375dc50f534d7a03becb88849297d0a01d8fceb2fef424c9de4fb",
+      "semanticFix": false,
+      "canonicalSHA256": "83515443ab4375dc50f534d7a03becb88849297d0a01d8fceb2fef424c9de4fb",
+      "outputSHA256": "5592647afd4b0f3a7e7023c5021f76e37b09b3ae636dc50e9e9e80fa9651dd77",
+      "bytes": 29488
+    },
+    {
+      "source": "estate-sync-peer-B2Y3Il2l.js",
+      "output": "estate-sync-peer-B2Y3Il2l-estate-604385b92ee0-55c21d30.js",
+      "originalSHA256": "55c21d3082e7b4e5e3093b0222a705711c99ecdc0bd94ac3e555d2e973d4ac10",
+      "semanticFix": false,
+      "canonicalSHA256": "55c21d3082e7b4e5e3093b0222a705711c99ecdc0bd94ac3e555d2e973d4ac10",
+      "outputSHA256": "50e98a189209d53aebde718b7b5e69ccb739e7c0a14648289fb1cba2d2295fa6",
+      "bytes": 1490
+    },
+    {
+      "source": "estate-weather-eTgw93Ry.js",
+      "output": "estate-weather-eTgw93Ry-estate-604385b92ee0-2d76d0ad.js",
+      "originalSHA256": "2d76d0ad3c36e2672904c56bd88e0d06aac1797689f91341b6e89c2935221fc9",
+      "semanticFix": false,
+      "canonicalSHA256": "2d76d0ad3c36e2672904c56bd88e0d06aac1797689f91341b6e89c2935221fc9",
+      "outputSHA256": "7e3b3c90cc29b4220e190a413aa97812e62500c0635623fbf26d7331090ed9c2",
+      "bytes": 4094
+    },
+    {
+      "source": "fish-CN39ax4K.js",
+      "output": "fish-CN39ax4K-estate-604385b92ee0-66d7a331.js",
+      "originalSHA256": "66d7a3313c79911b5fa7a5d20c1e638dad0fed30d98ba8b1a1c8e132d40209fe",
+      "semanticFix": false,
+      "canonicalSHA256": "66d7a3313c79911b5fa7a5d20c1e638dad0fed30d98ba8b1a1c8e132d40209fe",
+      "outputSHA256": "5efc6810832f2624554e02a1300b1157780e127a06e661d9bd975c8b0036576e",
+      "bytes": 405250
+    },
+    {
+      "source": "flashcards-card-DUi3M2Iy.js",
+      "output": "flashcards-card-DUi3M2Iy-estate-604385b92ee0-a3f13251.js",
+      "originalSHA256": "a3f13251afb30cdbe5e6afcaf441019112204c54367c7c84c863daba8595fa5c",
+      "semanticFix": false,
+      "canonicalSHA256": "a3f13251afb30cdbe5e6afcaf441019112204c54367c7c84c863daba8595fa5c",
+      "outputSHA256": "5c3f9c4df6fb06ed1209ef7c38bb5910c35e0f76b5f732a25ed9058b67fdccc0",
+      "bytes": 5544
+    },
+    {
+      "source": "focus-timer-CRB1J0O1.js",
+      "output": "focus-timer-CRB1J0O1-estate-604385b92ee0-b9c84623.js",
+      "originalSHA256": "b9c84623e6ce16d021770392990adf4d47180691b01524ab4aca15da7577ade5",
+      "semanticFix": false,
+      "canonicalSHA256": "b9c84623e6ce16d021770392990adf4d47180691b01524ab4aca15da7577ade5",
+      "outputSHA256": "4004df687b783a8fa74cc4a881e72756b94b2a8e618277b780540e50976d0ab0",
+      "bytes": 11648
+    },
+    {
+      "source": "formula-card-BGnRRYeE.js",
+      "output": "formula-card-BGnRRYeE-estate-604385b92ee0-22f49132.js",
+      "originalSHA256": "22f4913288281cbb3ad0d25f76926fe3939ccd4a98671ce99016a58acd36ae10",
+      "semanticFix": false,
+      "canonicalSHA256": "22f4913288281cbb3ad0d25f76926fe3939ccd4a98671ce99016a58acd36ae10",
+      "outputSHA256": "877dc16e9153c0ac85bb56df17cd2ccb8c01e127112073b3fedcead21b656c55",
+      "bytes": 2458
+    },
+    {
+      "source": "fx-converter-Dlv2c_ti.js",
+      "output": "fx-converter-Dlv2c_ti-estate-604385b92ee0-89f311d0.js",
+      "originalSHA256": "89f311d0d294c9752ccce57d34606b8e0ff67a4e8c80f7c8d91aa2f845393df5",
+      "semanticFix": false,
+      "canonicalSHA256": "89f311d0d294c9752ccce57d34606b8e0ff67a4e8c80f7c8d91aa2f845393df5",
+      "outputSHA256": "eb464dfee215dec1e7e5b7e9b0dfc07335cf3fcd6b0b0aa3171e472e0edfd439",
+      "bytes": 11420
+    },
+    {
+      "source": "game-AoTOvVAf.js",
+      "output": "game-AoTOvVAf-estate-604385b92ee0-c276a10c.js",
+      "originalSHA256": "c276a10c2daf2b1be1041c9402d61e411af2f4c1a5c5463894014abafbceba0b",
+      "semanticFix": false,
+      "canonicalSHA256": "c276a10c2daf2b1be1041c9402d61e411af2f4c1a5c5463894014abafbceba0b",
+      "outputSHA256": "811f01716ae2c7664bcc04e66b2f964d005282e14309e02bcdc561b367c41ea0",
+      "bytes": 32354
+    },
+    {
+      "source": "game-B0zzTonk.js",
+      "output": "game-B0zzTonk-estate-604385b92ee0-bd6c3cbc.js",
+      "originalSHA256": "bd6c3cbc34b8a4bb58fa78b6fa3ddfd60b3d0f6673aa5f92a79f0feff2a941a7",
+      "semanticFix": false,
+      "canonicalSHA256": "bd6c3cbc34b8a4bb58fa78b6fa3ddfd60b3d0f6673aa5f92a79f0feff2a941a7",
+      "outputSHA256": "1afe878ad72a128193ce57faeb94582b97ef3b9f2caff36772998520338855b9",
+      "bytes": 30929
+    },
+    {
+      "source": "game-B8Eba2jO.js",
+      "output": "game-B8Eba2jO-estate-604385b92ee0-9fe8e6c5.js",
+      "originalSHA256": "9fe8e6c58f06770ca071616cb8ae9a6826e8d2d9e1b0282cc87ca33943158d11",
+      "semanticFix": false,
+      "canonicalSHA256": "9fe8e6c58f06770ca071616cb8ae9a6826e8d2d9e1b0282cc87ca33943158d11",
+      "outputSHA256": "b52c439bcb18d48bf495f95333dc032fde7ca690cacf801e69f581a12caac0b5",
+      "bytes": 35420
+    },
+    {
+      "source": "game-BCmGJzHf.js",
+      "output": "game-BCmGJzHf-estate-604385b92ee0-865210e1.js",
+      "originalSHA256": "865210e11b399ef0fa9b212655cc2e1d81bf70ac4cffed035604ef3ec8122157",
+      "semanticFix": false,
+      "canonicalSHA256": "865210e11b399ef0fa9b212655cc2e1d81bf70ac4cffed035604ef3ec8122157",
+      "outputSHA256": "45275e0bb93928126f40e6226ffb617bf445e2d5dc8d1d3dc3d4356c38e7925a",
+      "bytes": 42647
+    },
+    {
+      "source": "game-BENdsIh9.js",
+      "output": "game-BENdsIh9-estate-604385b92ee0-1334bff6.js",
+      "originalSHA256": "1334bff6a13db5a4b915696032376c46a37999961b27eacef3edb61fcfb633d8",
+      "semanticFix": false,
+      "canonicalSHA256": "1334bff6a13db5a4b915696032376c46a37999961b27eacef3edb61fcfb633d8",
+      "outputSHA256": "8b4ccba46221b4191199cfe7e7e48b60e0de31b0e2c85aef60e0454e27150899",
+      "bytes": 37739
+    },
+    {
+      "source": "game-BEawbeac.js",
+      "output": "game-BEawbeac-estate-604385b92ee0-3a3b69d7.js",
+      "originalSHA256": "3a3b69d708772aedbf8dfa449c7d2f241398c76f148c52bbe1446be9a0ae4ff2",
+      "semanticFix": false,
+      "canonicalSHA256": "3a3b69d708772aedbf8dfa449c7d2f241398c76f148c52bbe1446be9a0ae4ff2",
+      "outputSHA256": "a1ca0dd76a74e2f0cf1cc28e5347958e666fdf45e53c0d0a1925fdbf8b9211a1",
+      "bytes": 51372
+    },
+    {
+      "source": "game-BHKKiUlG.js",
+      "output": "game-BHKKiUlG-estate-604385b92ee0-cf7bade9.js",
+      "originalSHA256": "cf7bade98cd20ce88d073be939cdb47befe517a6503ce18bb5f7323bd7f780c1",
+      "semanticFix": false,
+      "canonicalSHA256": "cf7bade98cd20ce88d073be939cdb47befe517a6503ce18bb5f7323bd7f780c1",
+      "outputSHA256": "8d216a5e53f50d0aa9d347f59b0f440752781291e62de8ad4219a52a0ad99590",
+      "bytes": 35453
+    },
+    {
+      "source": "game-BK6fUdBB.js",
+      "output": "game-BK6fUdBB-estate-604385b92ee0-1b47ee68.js",
+      "originalSHA256": "1b47ee68a6e1b4a071fdb59fe844ffb5df5d87d32adebd27157123ff2a1a02ea",
+      "semanticFix": false,
+      "canonicalSHA256": "1b47ee68a6e1b4a071fdb59fe844ffb5df5d87d32adebd27157123ff2a1a02ea",
+      "outputSHA256": "7c667faad8a215778c034ea089125e2d570f3acf08782288ffdce4af047eb8e9",
+      "bytes": 1802
+    },
+    {
+      "source": "game-Bf6pmdwR.js",
+      "output": "game-Bf6pmdwR-estate-604385b92ee0-f7105a29.js",
+      "originalSHA256": "f7105a299ae203720173dd76b39302255f2de2d9874651d940128d03e1a2f390",
+      "semanticFix": false,
+      "canonicalSHA256": "f7105a299ae203720173dd76b39302255f2de2d9874651d940128d03e1a2f390",
+      "outputSHA256": "8e5a1ccb4f2c69e5f4c81721eaaf0641acacb41b1556a01e7a37d80b0971a5dd",
+      "bytes": 26495
+    },
+    {
+      "source": "game-BjOc5GMd.js",
+      "output": "game-BjOc5GMd-estate-604385b92ee0-d865188e.js",
+      "originalSHA256": "d865188e5515c9a70168815e82095b39bfb70e26bbfd93c06a3b66089479725e",
+      "semanticFix": false,
+      "canonicalSHA256": "d865188e5515c9a70168815e82095b39bfb70e26bbfd93c06a3b66089479725e",
+      "outputSHA256": "33854be3c340d260ba245cacc686a2b3bf5fc9296e77b3d3c49170f9df5936d6",
+      "bytes": 33821
+    },
+    {
+      "source": "game-Bjj2vpIk.js",
+      "output": "game-Bjj2vpIk-estate-604385b92ee0-de4bd514.js",
+      "originalSHA256": "de4bd5148ad251897ca96870b19a07ed4fe89e315a91ba885fa36e512d38b818",
+      "semanticFix": false,
+      "canonicalSHA256": "de4bd5148ad251897ca96870b19a07ed4fe89e315a91ba885fa36e512d38b818",
+      "outputSHA256": "cefeb14458f90a0af12e4a7244eabf7a480a2c3672eabddd27db26f419de89d5",
+      "bytes": 18281
+    },
+    {
+      "source": "game-BpPq_N2D.js",
+      "output": "game-BpPq_N2D-estate-604385b92ee0-7f283cac.js",
+      "originalSHA256": "7f283cac1f82f74e8f395e1a7bf6d55a8f359e1cfd99479132ad799f6a6ca8d0",
+      "semanticFix": false,
+      "canonicalSHA256": "7f283cac1f82f74e8f395e1a7bf6d55a8f359e1cfd99479132ad799f6a6ca8d0",
+      "outputSHA256": "b4498cbdb455b5ce37bddabbbfcefe082ce8e76244cb0e3894833ad2db2b95af",
+      "bytes": 22194
+    },
+    {
+      "source": "game-Bppe1nyV.js",
+      "output": "game-Bppe1nyV-estate-604385b92ee0-29377bb0.js",
+      "originalSHA256": "29377bb0c0ac4784a00aaed3116e3e026a19c58ed4ce406f4b3ce280663a8e10",
+      "semanticFix": false,
+      "canonicalSHA256": "29377bb0c0ac4784a00aaed3116e3e026a19c58ed4ce406f4b3ce280663a8e10",
+      "outputSHA256": "97237af931029d6dbc78c22a0d7321e85828a8083272d3f8e16d9085ad76eedb",
+      "bytes": 18758
+    },
+    {
+      "source": "game-BtxseHH9.js",
+      "output": "game-BtxseHH9-estate-604385b92ee0-babac383.js",
+      "originalSHA256": "babac383e686eadd5e4dce501891f8d6daa086606f337d42cab3534d89612312",
+      "semanticFix": false,
+      "canonicalSHA256": "babac383e686eadd5e4dce501891f8d6daa086606f337d42cab3534d89612312",
+      "outputSHA256": "b7c07b03461d864d92c5d7fa65e258271aebe27f1ed641355331069a1db6e61c",
+      "bytes": 14673
+    },
+    {
+      "source": "game-BxaetTO4.js",
+      "output": "game-BxaetTO4-estate-604385b92ee0-a674053c.js",
+      "originalSHA256": "a674053c0e2ff999acda770f9a677962a9f9a7f8cd405a9f217c44f60080a12b",
+      "semanticFix": false,
+      "canonicalSHA256": "a674053c0e2ff999acda770f9a677962a9f9a7f8cd405a9f217c44f60080a12b",
+      "outputSHA256": "f8c0ea1e1558f2414cc0a9b3917ce22836da4914ce66b5bd9c36efc6cd7f7cf3",
+      "bytes": 260621
+    },
+    {
+      "source": "game-ByJCtOWx.js",
+      "output": "game-ByJCtOWx-estate-604385b92ee0-468c3706.js",
+      "originalSHA256": "468c37060c8aeee82200546fcda2ab26affc150bf40b83edce353383862b5518",
+      "semanticFix": false,
+      "canonicalSHA256": "468c37060c8aeee82200546fcda2ab26affc150bf40b83edce353383862b5518",
+      "outputSHA256": "9132d8bc58367c4f9bae698f2e4b5a9f0843e9f0b1740aa77702d1c869c8a0a4",
+      "bytes": 35682
+    },
+    {
+      "source": "game-CDAKCrFn.js",
+      "output": "game-CDAKCrFn-estate-604385b92ee0-a5f56fef.js",
+      "originalSHA256": "a5f56fefd1a60c71a0866fb15187761020ac239979f1ebd6c5df7eba25e3cba1",
+      "semanticFix": false,
+      "canonicalSHA256": "a5f56fefd1a60c71a0866fb15187761020ac239979f1ebd6c5df7eba25e3cba1",
+      "outputSHA256": "17bf1b7e04a8b3b0cfe73fbaba8024302093699f147249aa9b4f18ea28eccd8d",
+      "bytes": 47603
+    },
+    {
+      "source": "game-CHeH5L_Z.js",
+      "output": "game-CHeH5L_Z-estate-604385b92ee0-5a13ba19.js",
+      "originalSHA256": "5a13ba195f4a9b178c104ce12d005202a0608857f2722150ae4b2a50bd83724b",
+      "semanticFix": false,
+      "canonicalSHA256": "5a13ba195f4a9b178c104ce12d005202a0608857f2722150ae4b2a50bd83724b",
+      "outputSHA256": "c001e8d752e717ad93418426de36c1d98ca43876e131ca7b7add541ae740e12e",
+      "bytes": 127312
+    },
+    {
+      "source": "game-CIzLPu2E.js",
+      "output": "game-CIzLPu2E-estate-604385b92ee0-aaac426c.js",
+      "originalSHA256": "aaac426c0b8fab390e613b55ea037b974349361979f3c53153c8f05fdec91990",
+      "semanticFix": false,
+      "canonicalSHA256": "aaac426c0b8fab390e613b55ea037b974349361979f3c53153c8f05fdec91990",
+      "outputSHA256": "3e0e67a68dae5a95b5b0dc8c2a859c4e510eb9b281e98f9cfea6331fbe7089a0",
+      "bytes": 27293
+    },
+    {
+      "source": "game-CRJsOEo3.js",
+      "output": "game-CRJsOEo3-estate-604385b92ee0-6bcb5113.js",
+      "originalSHA256": "6bcb51131c281835a959d928e7ea9a7a720b144ea9b2139ef3c89adf43adf3ee",
+      "semanticFix": false,
+      "canonicalSHA256": "6bcb51131c281835a959d928e7ea9a7a720b144ea9b2139ef3c89adf43adf3ee",
+      "outputSHA256": "01524e9c1f415e0e9acfa5754aa575d3f7f6d72850b412776437bac1300092a7",
+      "bytes": 8432
+    },
+    {
+      "source": "game-Cb0oSBeu.js",
+      "output": "game-Cb0oSBeu-estate-604385b92ee0-a01c94c7.js",
+      "originalSHA256": "a01c94c7818dbaa114de012e52e6c1438c3fc7b8d90a4cac32b213744fce7fd8",
+      "semanticFix": false,
+      "canonicalSHA256": "a01c94c7818dbaa114de012e52e6c1438c3fc7b8d90a4cac32b213744fce7fd8",
+      "outputSHA256": "1a1e1a958b7b9a45cff142cfa57b50045ed334315f94286ab9f6916467641e44",
+      "bytes": 80253
+    },
+    {
+      "source": "game-CgN83890.js",
+      "output": "game-CgN83890-estate-604385b92ee0-3430eca5.js",
+      "originalSHA256": "3430eca5c07d00545d37b51773884123af292137d814e8620e0861443e2aba8d",
+      "semanticFix": false,
+      "canonicalSHA256": "3430eca5c07d00545d37b51773884123af292137d814e8620e0861443e2aba8d",
+      "outputSHA256": "bd7592a0f2b228fe97a74219773d7269414a578f3bded527b1e6d1d75c393121",
+      "bytes": 16624
+    },
+    {
+      "source": "game-CuORd8ef.js",
+      "output": "game-CuORd8ef-estate-604385b92ee0-cacee76f.js",
+      "originalSHA256": "cacee76f06a1525a5d88068784261bb4b12ccff5cd30b19ae2ad15d72ae74486",
+      "semanticFix": false,
+      "canonicalSHA256": "cacee76f06a1525a5d88068784261bb4b12ccff5cd30b19ae2ad15d72ae74486",
+      "outputSHA256": "81f90b77143959295c6068f39d5a5a4c39f65b6a629c628a93f099a94300f13f",
+      "bytes": 28140
+    },
+    {
+      "source": "game-CxKOHVzx.js",
+      "output": "game-CxKOHVzx-estate-604385b92ee0-c512998b.js",
+      "originalSHA256": "c512998b9cd77a482a544fd5d602f20547d4ed15e0b010ec2677aae9fbcf0976",
+      "semanticFix": false,
+      "canonicalSHA256": "c512998b9cd77a482a544fd5d602f20547d4ed15e0b010ec2677aae9fbcf0976",
+      "outputSHA256": "521ea21f2900cc64506370e8d24c4adc34bf704c62f7a904bdd3f77ed39611ed",
+      "bytes": 40576
+    },
+    {
+      "source": "game-DNcQXCCE.js",
+      "output": "game-DNcQXCCE-estate-604385b92ee0-d31c1a14.js",
+      "originalSHA256": "d31c1a14a90ecdd67ac9f48165074824c61db4646824ae4b3fab9a0c4390b435",
+      "semanticFix": false,
+      "canonicalSHA256": "d31c1a14a90ecdd67ac9f48165074824c61db4646824ae4b3fab9a0c4390b435",
+      "outputSHA256": "82ead2d8addc4852b969a9783afc27ba1140abfabbd0f04add49389dbec40d0c",
+      "bytes": 25536
+    },
+    {
+      "source": "game-DOBz1lST.js",
+      "output": "game-DOBz1lST-estate-604385b92ee0-7fdbc992.js",
+      "originalSHA256": "7fdbc9926a35941c61927ddce428496cc02994394e2cbd830ddaea0da02169bb",
+      "semanticFix": false,
+      "canonicalSHA256": "7fdbc9926a35941c61927ddce428496cc02994394e2cbd830ddaea0da02169bb",
+      "outputSHA256": "5c100a678fd9d5b078499e1352c35062f8d1f562c17bc5a2b2098f3fa9bbc385",
+      "bytes": 25251
+    },
+    {
+      "source": "game-DPwHOm3O.js",
+      "output": "game-DPwHOm3O-estate-604385b92ee0-27ccd6d9.js",
+      "originalSHA256": "27ccd6d97b077068564fffc6bbe1eb375557d3886aa5ec8653360f195e77f873",
+      "semanticFix": false,
+      "canonicalSHA256": "27ccd6d97b077068564fffc6bbe1eb375557d3886aa5ec8653360f195e77f873",
+      "outputSHA256": "61bb28849fccad71d62cb4dc62d79a6ec05e3ac486827281b571ac04f98d6449",
+      "bytes": 21449
+    },
+    {
+      "source": "game-DQCj4lPR.js",
+      "output": "game-DQCj4lPR-estate-604385b92ee0-3708aa68.js",
+      "originalSHA256": "3708aa68e3ab91f8cfecee90d38570f6121b7f7644f7976fdde0544db3fcfdaa",
+      "semanticFix": false,
+      "canonicalSHA256": "3708aa68e3ab91f8cfecee90d38570f6121b7f7644f7976fdde0544db3fcfdaa",
+      "outputSHA256": "3893991caba0ab71adc211f6c5dd746b693a4be835c42ff9476136fe8b2292fc",
+      "bytes": 18436
+    },
+    {
+      "source": "game-DcCUQMYh.js",
+      "output": "game-DcCUQMYh-estate-604385b92ee0-b10ee03f.js",
+      "originalSHA256": "b10ee03f5676e9b8c1a8d02acaccda5ffc0389e49b2e2c85cdbb78748300cd66",
+      "semanticFix": false,
+      "canonicalSHA256": "b10ee03f5676e9b8c1a8d02acaccda5ffc0389e49b2e2c85cdbb78748300cd66",
+      "outputSHA256": "9776579a2b127d5681c24d997f2d661b593c50fc09da1a6dd69a1aaaed03d571",
+      "bytes": 27076
+    },
+    {
+      "source": "game-DgZEYCBs.js",
+      "output": "game-DgZEYCBs-estate-604385b92ee0-fd7fa6fb.js",
+      "originalSHA256": "fd7fa6fbf50c1a7de653f558f83b38b41d2491dd5f77df7e0e3484ebc887fa2f",
+      "semanticFix": false,
+      "canonicalSHA256": "fd7fa6fbf50c1a7de653f558f83b38b41d2491dd5f77df7e0e3484ebc887fa2f",
+      "outputSHA256": "c55f131d6a103d949c856f7d198b42cc1c2f2cb0b6ae112cefd09368efc664a4",
+      "bytes": 18288
+    },
+    {
+      "source": "game-Dn_N1y0i.js",
+      "output": "game-Dn_N1y0i-estate-604385b92ee0-1de1ad96.js",
+      "originalSHA256": "1de1ad968e39e01dc213f14d46f7a94e911c5d8e48f097354f272725532c415a",
+      "semanticFix": false,
+      "canonicalSHA256": "1de1ad968e39e01dc213f14d46f7a94e911c5d8e48f097354f272725532c415a",
+      "outputSHA256": "e5a1996895a3f8f23d1263a6eb6eb5b4d3ef8dee7217794fce61c6b4f4630f44",
+      "bytes": 33777
+    },
+    {
+      "source": "game-DqqPqaH9.js",
+      "output": "game-DqqPqaH9-estate-604385b92ee0-cd0b9aee.js",
+      "originalSHA256": "cd0b9aeec44793ca2493697a6686a96ff3b632c03d1b4922d3e0ccf0085538e8",
+      "semanticFix": false,
+      "canonicalSHA256": "cd0b9aeec44793ca2493697a6686a96ff3b632c03d1b4922d3e0ccf0085538e8",
+      "outputSHA256": "ddc284357127063cbf1aac061ca0ad54cc35fee8f6831ff177a8c13501c7357d",
+      "bytes": 2417
+    },
+    {
+      "source": "game-Ds_Xy7Ov.js",
+      "output": "game-Ds_Xy7Ov-estate-604385b92ee0-c4ae78f6.js",
+      "originalSHA256": "c4ae78f6eab8eccf31e961fa3db0f7105a3830358c42a41dcc65794a866994fc",
+      "semanticFix": false,
+      "canonicalSHA256": "c4ae78f6eab8eccf31e961fa3db0f7105a3830358c42a41dcc65794a866994fc",
+      "outputSHA256": "e7a0a3a616c2eca1863a7b45e02fc020a4011aa9cc16dc1c00e0900e46403282",
+      "bytes": 32531
+    },
+    {
+      "source": "game-Dvg3sp9a.js",
+      "output": "game-Dvg3sp9a-estate-604385b92ee0-a6b237ff.js",
+      "originalSHA256": "a6b237ffb72655b440473762b7d35618489d57f3eb0043f96ac96fe9a4cde986",
+      "semanticFix": false,
+      "canonicalSHA256": "a6b237ffb72655b440473762b7d35618489d57f3eb0043f96ac96fe9a4cde986",
+      "outputSHA256": "191e1d905fa811d7a143fb04efb21cab968d1b0cbb9d6ba1549789ab1b003f5b",
+      "bytes": 34468
+    },
+    {
+      "source": "game-FfSz4C8Q.js",
+      "output": "game-FfSz4C8Q-estate-604385b92ee0-2e395f7c.js",
+      "originalSHA256": "2e395f7cd1cc3ad96f3f0d4fe10a170199b78116bfa38c46745d304b980d07ae",
+      "semanticFix": false,
+      "canonicalSHA256": "2e395f7cd1cc3ad96f3f0d4fe10a170199b78116bfa38c46745d304b980d07ae",
+      "outputSHA256": "43f51316c47ad00f08dcaded1f27e38f7ffb35e37a359bb7f30238bc0205cff4",
+      "bytes": 27421
+    },
+    {
+      "source": "game-PipOKtdv.js",
+      "output": "game-PipOKtdv-estate-604385b92ee0-fbad1bc6.js",
+      "originalSHA256": "fbad1bc613f59278b523e116c2207c43332d640b77f881f15e79968fbd86d40b",
+      "semanticFix": false,
+      "canonicalSHA256": "fbad1bc613f59278b523e116c2207c43332d640b77f881f15e79968fbd86d40b",
+      "outputSHA256": "d160b65bd9597ba3e85b85e2b85caf7e02f57164ab7fa0c82db07b3507564dcf",
+      "bytes": 18119
+    },
+    {
+      "source": "game-RPpEY3Wt.js",
+      "output": "game-RPpEY3Wt-estate-604385b92ee0-4750328d.js",
+      "originalSHA256": "4750328d37ca7757607345179a10d3c2f02a57421a1d5042b48b6f7a0f0f690c",
+      "semanticFix": false,
+      "canonicalSHA256": "4750328d37ca7757607345179a10d3c2f02a57421a1d5042b48b6f7a0f0f690c",
+      "outputSHA256": "1171712ea73ad73a9fd8277b20fbc2492d24b7633c046b029ea0417feae2e86c",
+      "bytes": 111783
+    },
+    {
+      "source": "game-UKPu2Et9.js",
+      "output": "game-UKPu2Et9-estate-604385b92ee0-3b4d9ab9.js",
+      "originalSHA256": "3b4d9ab90d6eb4ad518dbdb67af3ef4c6c954b125229821e19aa845c95428388",
+      "semanticFix": false,
+      "canonicalSHA256": "3b4d9ab90d6eb4ad518dbdb67af3ef4c6c954b125229821e19aa845c95428388",
+      "outputSHA256": "ecf9ad8e8114565078313dbc1187af176b20ca72f464520d2434462b04d8be1d",
+      "bytes": 36158
+    },
+    {
+      "source": "game-Vw8WnyHu.js",
+      "output": "game-Vw8WnyHu-estate-604385b92ee0-962fe1df.js",
+      "originalSHA256": "962fe1dfe4e2ed5fa6427412a0fe357e6f091a3d0d25eb302be054cea408170a",
+      "semanticFix": false,
+      "canonicalSHA256": "962fe1dfe4e2ed5fa6427412a0fe357e6f091a3d0d25eb302be054cea408170a",
+      "outputSHA256": "ba931863c420b76cc77b15da5657a5168dfbe6ccdad3ff1888d57ae736720c93",
+      "bytes": 21980
+    },
+    {
+      "source": "game-b93bZL1E.js",
+      "output": "game-b93bZL1E-estate-604385b92ee0-fff4c5be.js",
+      "originalSHA256": "fff4c5be2f838a98c65f880f65439acb6283e85d4e46ab1749abbbc8add4eaaa",
+      "semanticFix": false,
+      "canonicalSHA256": "fff4c5be2f838a98c65f880f65439acb6283e85d4e46ab1749abbbc8add4eaaa",
+      "outputSHA256": "e133300f0f49da6e836598777a62af80186ad12823f5a5027d0cf25925f4ab86",
+      "bytes": 18052
+    },
+    {
+      "source": "game-cP7gSXPs.js",
+      "output": "game-cP7gSXPs-estate-604385b92ee0-8c384d09.js",
+      "originalSHA256": "8c384d091757209197f33992b2f5ccd89910ffe9214fbc739a5730e709ef3a75",
+      "semanticFix": false,
+      "canonicalSHA256": "8c384d091757209197f33992b2f5ccd89910ffe9214fbc739a5730e709ef3a75",
+      "outputSHA256": "dba27b1ec04dfae80bca8295e203643311d60e412f6518d828f2c092664a0c5e",
+      "bytes": 34866
+    },
+    {
+      "source": "game-e3Ai6Oww.js",
+      "output": "game-e3Ai6Oww-estate-604385b92ee0-42fc39b9.js",
+      "originalSHA256": "42fc39b9e8b5bd276b39253658bd0f98e6356672f6454dd3f95d19085d4d871f",
+      "semanticFix": false,
+      "canonicalSHA256": "42fc39b9e8b5bd276b39253658bd0f98e6356672f6454dd3f95d19085d4d871f",
+      "outputSHA256": "a7bb9e5feb0447e1b790a5c4c2999f48edc55cf9731e95f7c93ec7c881356531",
+      "bytes": 15318
+    },
+    {
+      "source": "game-f9DbI4pG.js",
+      "output": "game-f9DbI4pG-estate-604385b92ee0-53e7219e.js",
+      "originalSHA256": "53e7219e9e8e31862ac7240834b464b5b3c424905c5335978df81677d03ed1dd",
+      "semanticFix": false,
+      "canonicalSHA256": "53e7219e9e8e31862ac7240834b464b5b3c424905c5335978df81677d03ed1dd",
+      "outputSHA256": "4d2e71f12dad8f6602034dcff8a552f92ba5a42b104dd971bd48f3dc7da8df91",
+      "bytes": 22287
+    },
+    {
+      "source": "game-room-themes-Bi_XHhGA.js",
+      "output": "game-room-themes-Bi_XHhGA-estate-604385b92ee0-d52fc139.js",
+      "originalSHA256": "d52fc139af360a9ac846fdab2b71ec972f0efb2c50986b5579dc18112c1cf0ac",
+      "semanticFix": false,
+      "canonicalSHA256": "d52fc139af360a9ac846fdab2b71ec972f0efb2c50986b5579dc18112c1cf0ac",
+      "outputSHA256": "87bc73ba2b89b2c9e2784d8ddd747cf1b349c0be445095b56de2523c1e19c95c",
+      "bytes": 3874
+    },
+    {
+      "source": "game-sound-switch-Cq1fxXlA.js",
+      "output": "game-sound-switch-Cq1fxXlA-estate-604385b92ee0-57107791.js",
+      "originalSHA256": "57107791dca27354a50e76d99287f5184966e87cf76882990ad4b2bec16e8491",
+      "semanticFix": false,
+      "canonicalSHA256": "57107791dca27354a50e76d99287f5184966e87cf76882990ad4b2bec16e8491",
+      "outputSHA256": "5f2650b29aa7df87d642bb12898e9884b68efec9d71741a5dd4661082f57fc17",
+      "bytes": 711
+    },
+    {
+      "source": "game-vCfpJu5a.js",
+      "output": "game-vCfpJu5a-estate-604385b92ee0-3c6334f2.js",
+      "originalSHA256": "3c6334f24cdf16d3f0d5b2bea9ddefd4211ce185fc5b29b5e1bcc9e6f7e7ab59",
+      "semanticFix": false,
+      "canonicalSHA256": "3c6334f24cdf16d3f0d5b2bea9ddefd4211ce185fc5b29b5e1bcc9e6f7e7ab59",
+      "outputSHA256": "52abd75647e3437763f93e844beec74d7645cb09b4606a2c96719b8eb0fbafb1",
+      "bytes": 28685
+    },
+    {
+      "source": "game-z25kmcf_.js",
+      "output": "game-z25kmcf_-estate-604385b92ee0-9633efea.js",
+      "originalSHA256": "9633efeab2b5621cd377fe9fe7da63485ff84ebec8b7dff6413c6abf39e07357",
+      "semanticFix": false,
+      "canonicalSHA256": "9633efeab2b5621cd377fe9fe7da63485ff84ebec8b7dff6413c6abf39e07357",
+      "outputSHA256": "59a1b7d21b3388a3166336f2283bafeb16c41b6256543bcbb1a4f501f0485eac",
+      "bytes": 64752
+    },
+    {
+      "source": "garden-card-Dl3XIFrA.js",
+      "output": "garden-card-Dl3XIFrA-estate-604385b92ee0-e2a8ec29.js",
+      "originalSHA256": "e2a8ec29c28313763ff7e5a394f712161ebe82ff93c9a3697fafc0b98cbffe6f",
+      "semanticFix": false,
+      "canonicalSHA256": "e2a8ec29c28313763ff7e5a394f712161ebe82ff93c9a3697fafc0b98cbffe6f",
+      "outputSHA256": "e8458fa0578b75f18cea2a214f68144663a0041eec13dfb045c0766de2847a2a",
+      "bytes": 2683
+    },
+    {
+      "source": "gpa-card-ChqTdi3S.js",
+      "output": "gpa-card-ChqTdi3S-estate-604385b92ee0-2cd71425.js",
+      "originalSHA256": "2cd71425cee0e634c52e6aa30c31f0c4216c5e8b5bc95d7d06fa05a92c58b2a8",
+      "semanticFix": false,
+      "canonicalSHA256": "2cd71425cee0e634c52e6aa30c31f0c4216c5e8b5bc95d7d06fa05a92c58b2a8",
+      "outputSHA256": "302ccef03c26f9438e52c180cd1f56306f55647ca7e0fd45b72c4c0aeadb097c",
+      "bytes": 6775
+    },
+    {
+      "source": "handbook-D1tjr0K-.js",
+      "output": "handbook-D1tjr0K--estate-604385b92ee0-1e136c0d.js",
+      "originalSHA256": "1e136c0d02a1515044de9b69ea4cfb6ab67179d333619560ab91a0013a8daed8",
+      "semanticFix": false,
+      "canonicalSHA256": "1e136c0d02a1515044de9b69ea4cfb6ab67179d333619560ab91a0013a8daed8",
+      "outputSHA256": "181774114ccaf1a8b9eabad25517b02f6bc6d6cde5097950ae197adcfc20bb47",
+      "bytes": 6878
+    },
+    {
+      "source": "heron-room-B6AdjWRJ.js",
+      "output": "heron-room-B6AdjWRJ-estate-604385b92ee0-1f1b4708.js",
+      "originalSHA256": "1f1b470828480f2f6e3c935033c260d5d74f3dae6d321019f7d605f48086b194",
+      "semanticFix": false,
+      "canonicalSHA256": "1f1b470828480f2f6e3c935033c260d5d74f3dae6d321019f7d605f48086b194",
+      "outputSHA256": "8e1600943e9f3b8c27fa68a2dc2affe35ed5c43588bde58112b5108c3918694a",
+      "bytes": 8965
+    },
+    {
+      "source": "history-store-DMMuyn7_.js",
+      "output": "history-store-DMMuyn7_-estate-604385b92ee0-1db0367d.js",
+      "originalSHA256": "1db0367d866a52733bed692f0142180a9562a0929fefba869948488afddffc48",
+      "semanticFix": false,
+      "canonicalSHA256": "1db0367d866a52733bed692f0142180a9562a0929fefba869948488afddffc48",
+      "outputSHA256": "9bfebbac858558ed404416a24d293d28eea3eaff7850349c1e699609456fa00f",
+      "bytes": 2304
+    },
+    {
+      "source": "home-layout-D-jaGa11.js",
+      "output": "home-layout-D-jaGa11-estate-604385b92ee0-049bbc10.js",
+      "originalSHA256": "049bbc10549780f539526ec421532ad0d9bec6290d94a959357eea5c6439f1f4",
+      "semanticFix": false,
+      "canonicalSHA256": "049bbc10549780f539526ec421532ad0d9bec6290d94a959357eea5c6439f1f4",
+      "outputSHA256": "1782087c4f929d7631af20eefd2f75d5b6082b9982f1fe0d79f94a1ad0a6060c",
+      "bytes": 649
+    },
+    {
+      "source": "home-layout-panel-Jsngk6Se.js",
+      "output": "home-layout-panel-Jsngk6Se-estate-604385b92ee0-8d741426.js",
+      "originalSHA256": "8d7414266b63e0aa05682883e583e7654bcae0c0f07db02fb58edc404f2a7618",
+      "semanticFix": false,
+      "canonicalSHA256": "8d7414266b63e0aa05682883e583e7654bcae0c0f07db02fb58edc404f2a7618",
+      "outputSHA256": "c43dde86009a48e4b8acb2bbf315dd2e895aabdda6e53fdbb138d754158970aa",
+      "bytes": 1506
+    },
+    {
+      "source": "home-layout-picker-s3F14cok.js",
+      "output": "home-layout-picker-s3F14cok-estate-604385b92ee0-0edcc7d0.js",
+      "originalSHA256": "0edcc7d0c9495f61918927f5f84b97abe72987438db45ded4218f573245bcd0c",
+      "semanticFix": false,
+      "canonicalSHA256": "0edcc7d0c9495f61918927f5f84b97abe72987438db45ded4218f573245bcd0c",
+      "outputSHA256": "2ba544de8dbff181d016f7f391e8fb9ae4c14cb5beec25d04362a231e8bd2971",
+      "bytes": 3468
+    },
+    {
+      "source": "idb-Bw8Vz8T8.js",
+      "output": "idb-Bw8Vz8T8-estate-604385b92ee0-06421820.js",
+      "originalSHA256": "6d269eb7328bacfe220ed21ec60127ca5a69957fc567b8c7e2a25c2e3e6c8cfb",
+      "semanticFix": true,
+      "canonicalSHA256": "06421820081d2641d93e739f6954009417adfda4a40343c7be20c09c57eeb6a3",
+      "outputSHA256": "06421820081d2641d93e739f6954009417adfda4a40343c7be20c09c57eeb6a3",
+      "bytes": 1102
+    },
+    {
+      "source": "import-export-BxbhFkO3.js",
+      "output": "import-export-BxbhFkO3-estate-604385b92ee0-bc1ce8f0.js",
+      "originalSHA256": "bc1ce8f0fe0bd087ea112124d7294fad9200f7a27d18882ee8e2147f24e04aae",
+      "semanticFix": false,
+      "canonicalSHA256": "bc1ce8f0fe0bd087ea112124d7294fad9200f7a27d18882ee8e2147f24e04aae",
+      "outputSHA256": "530248d667afc5c593bad3cb2d199e11416938eb5587ddba7c65a4a4f0de5cd2",
+      "bytes": 19666
+    },
+    {
+      "source": "index-C9yL8V4g.js",
+      "output": "index-C9yL8V4g-estate-604385b92ee0-1c5996ac.js",
+      "originalSHA256": "1c5996acbf4109e1f90d9ac4bd9ad05ef149ef19f174ce8c05fccd5cc58fcde6",
+      "semanticFix": false,
+      "canonicalSHA256": "1c5996acbf4109e1f90d9ac4bd9ad05ef149ef19f174ce8c05fccd5cc58fcde6",
+      "outputSHA256": "cb8372cc8b2deb50aa723d4b06ddf514444ab2e7bed011798b383ea3f5328526",
+      "bytes": 418031
+    },
+    {
+      "source": "library-BQ0AXaCJ.js",
+      "output": "library-BQ0AXaCJ-estate-604385b92ee0-3086ea57.js",
+      "originalSHA256": "3086ea570f3487f5a7ac4fdf92a840059c59534b56b1de710ebc29bc49c0a41f",
+      "semanticFix": false,
+      "canonicalSHA256": "3086ea570f3487f5a7ac4fdf92a840059c59534b56b1de710ebc29bc49c0a41f",
+      "outputSHA256": "67131a2cae2bbe13a3718bfd730585b4ba3e8cc20cc50a88b4e0e9414fdfc5de",
+      "bytes": 6238
+    },
+    {
+      "source": "library-YprIbrnL.js",
+      "output": "library-YprIbrnL-estate-604385b92ee0-383a2aa2.js",
+      "originalSHA256": "383a2aa2d44e5b45457381798eb47b8237cca28f44674abc5c890f4956112499",
+      "semanticFix": false,
+      "canonicalSHA256": "383a2aa2d44e5b45457381798eb47b8237cca28f44674abc5c890f4956112499",
+      "outputSHA256": "989c442df8cdb4f6dc4caf7ab2d5b850bfc7c63b317b184fd07946101e1db488",
+      "bytes": 17788
+    },
+    {
+      "source": "library-export-Cn7s1vY-.js",
+      "output": "library-export-Cn7s1vY--estate-604385b92ee0-203500c8.js",
+      "originalSHA256": "203500c86eed8f4d012c5c9d88247039ee8fa6581dca715817fb7938bc22b59c",
+      "semanticFix": false,
+      "canonicalSHA256": "203500c86eed8f4d012c5c9d88247039ee8fa6581dca715817fb7938bc22b59c",
+      "outputSHA256": "b15966eb1ab4a6135cd4ecf1dc8e0919f762ab78da8b41f11a1024d1794e69f2",
+      "bytes": 200
+    },
+    {
+      "source": "library-ops-CvRpMpoF.js",
+      "output": "library-ops-CvRpMpoF-estate-604385b92ee0-425202a4.js",
+      "originalSHA256": "425202a4e4c9ce41e9cbbf0eaa7603471736b3676d191e7b94a295c7a62bf830",
+      "semanticFix": false,
+      "canonicalSHA256": "425202a4e4c9ce41e9cbbf0eaa7603471736b3676d191e7b94a295c7a62bf830",
+      "outputSHA256": "fd394ec35611f95a6fdec93fdfb7307828b9bc36a2d9d8c2ce7cf5fafa945ee3",
+      "bytes": 3659
+    },
+    {
+      "source": "live-D1A1aztj.js",
+      "output": "live-D1A1aztj-estate-604385b92ee0-c1062587.js",
+      "originalSHA256": "c1062587e3ca0b3d51597beb3c02e4d9471e05c2ff03a6a7a10b0c259f874a4a",
+      "semanticFix": false,
+      "canonicalSHA256": "c1062587e3ca0b3d51597beb3c02e4d9471e05c2ff03a6a7a10b0c259f874a4a",
+      "outputSHA256": "33b92681df5dab8eff6e51202e74b10b95a652ed012e65a96ba5aefeea49e97c",
+      "bytes": 10566
+    },
+    {
+      "source": "live-cards-Cj8zXo-8.js",
+      "output": "live-cards-Cj8zXo-8-estate-604385b92ee0-d70dd754.js",
+      "originalSHA256": "d70dd754f9a9a707f372ee20077e80271bbd87a52f21bacb10ffe4bfac4d5a32",
+      "semanticFix": false,
+      "canonicalSHA256": "d70dd754f9a9a707f372ee20077e80271bbd87a52f21bacb10ffe4bfac4d5a32",
+      "outputSHA256": "624af4c9cf12e64b7164a627bcc6e4e0c4869f3c4a342d94281ad0308f26a58c",
+      "bytes": 404
+    },
+    {
+      "source": "live-save-BbU9qyo5.js",
+      "output": "live-save-BbU9qyo5-estate-604385b92ee0-d8fea05a.js",
+      "originalSHA256": "d8fea05a14908970553ec2e2a71a9d4ac8d82cc930f828ec9e4b52fbe474ab53",
+      "semanticFix": false,
+      "canonicalSHA256": "d8fea05a14908970553ec2e2a71a9d4ac8d82cc930f828ec9e4b52fbe474ab53",
+      "outputSHA256": "35f5760091d7d1cefcc356dccab466148af1b1cd2223f525ae1b86146301ee39",
+      "bytes": 13684
+    },
+    {
+      "source": "load-CnghlqFY.js",
+      "output": "load-CnghlqFY-estate-604385b92ee0-832e30b3.js",
+      "originalSHA256": "832e30b342707587c073ec6fdca3a9b4b0fde7007f292009c1a1e78cc6cb4559",
+      "semanticFix": false,
+      "canonicalSHA256": "832e30b342707587c073ec6fdca3a9b4b0fde7007f292009c1a1e78cc6cb4559",
+      "outputSHA256": "7489954d055cc023826d13fe5fabe90f115ec2d61b8ba47b48ae6f718c9dfced",
+      "bytes": 12566
+    },
+    {
+      "source": "loading-vitals-card-CPTKS4r3.js",
+      "output": "loading-vitals-card-CPTKS4r3-estate-604385b92ee0-de113ba1.js",
+      "originalSHA256": "de113ba19f0c920efc1869fa64d0b8b0254950ca606d1ffe8dbb35ed8fa46b8a",
+      "semanticFix": false,
+      "canonicalSHA256": "de113ba19f0c920efc1869fa64d0b8b0254950ca606d1ffe8dbb35ed8fa46b8a",
+      "outputSHA256": "c5244e0488d790e67835055bc9057514a5f0d32e6e6e6bc5abe187a0fc63773f",
+      "bytes": 1264
+    },
+    {
+      "source": "markdown-html-Du-te07R.js",
+      "output": "markdown-html-Du-te07R-estate-604385b92ee0-c6d4a82f.js",
+      "originalSHA256": "c6d4a82f659903da8c2933894f54c707c9ffb1ccafa0785ab1a5d667d3bb5768",
+      "semanticFix": false,
+      "canonicalSHA256": "c6d4a82f659903da8c2933894f54c707c9ffb1ccafa0785ab1a5d667d3bb5768",
+      "outputSHA256": "9399d1d855e91ad8a75c832661a1ff60268e0097091e0811b7436f8ed42629ef",
+      "bytes": 14030
+    },
+    {
+      "source": "matrix-card-CBNi0_-1.js",
+      "output": "matrix-card-CBNi0_-1-estate-604385b92ee0-2bb9c35f.js",
+      "originalSHA256": "2bb9c35fc1c1bb12fe7b680e6b469421d7939fd2b25f634f22ef9e2dc3630257",
+      "semanticFix": false,
+      "canonicalSHA256": "2bb9c35fc1c1bb12fe7b680e6b469421d7939fd2b25f634f22ef9e2dc3630257",
+      "outputSHA256": "fc29a9cfda4978b4eca0ba725397ce0fc6b13d1e652afc7e8cfa63d6393ee1eb",
+      "bytes": 5671
+    },
+    {
+      "source": "media-BtT0feGD.js",
+      "output": "media-BtT0feGD-estate-604385b92ee0-cd43f62c.js",
+      "originalSHA256": "cd43f62c4aa83548e4b20021a991d10dee43f20425f92ea878481957eb2df405",
+      "semanticFix": false,
+      "canonicalSHA256": "cd43f62c4aa83548e4b20021a991d10dee43f20425f92ea878481957eb2df405",
+      "outputSHA256": "84334277a9adc72182fa3e9ea4be71213c5ef1d8563a34ec3d5c490a361a4cc4",
+      "bytes": 7400
+    },
+    {
+      "source": "media-store-VHkLesPn.js",
+      "output": "media-store-VHkLesPn-estate-604385b92ee0-27b49e9e.js",
+      "originalSHA256": "27b49e9efa8c329a9ca40bb9aaf06699a29b3c9ce596a66e4b32a1c3edf48ee9",
+      "semanticFix": false,
+      "canonicalSHA256": "27b49e9efa8c329a9ca40bb9aaf06699a29b3c9ce596a66e4b32a1c3edf48ee9",
+      "outputSHA256": "cf084a8d587a99824995d15ce5c30baef5c6263fef9d3a5aa67d8192577a09ba",
+      "bytes": 3682
+    },
+    {
+      "source": "media-view-DGLf4CKC.js",
+      "output": "media-view-DGLf4CKC-estate-604385b92ee0-c238b24c.js",
+      "originalSHA256": "c238b24cb5d904bbb8faabd84a099939d24b7886d94b315430e085478b840296",
+      "semanticFix": false,
+      "canonicalSHA256": "c238b24cb5d904bbb8faabd84a099939d24b7886d94b315430e085478b840296",
+      "outputSHA256": "6530ef8b4d9b017e2b31d159170fec8a8054ec75f715aa073eded70a69571bf0",
+      "bytes": 12399
+    },
+    {
+      "source": "menus-B5XKRNcf.js",
+      "output": "menus-B5XKRNcf-estate-604385b92ee0-946daaf8.js",
+      "originalSHA256": "946daaf84f932e285e16eb3c5831a4c11d3ecc08fd7f9da34258bd708a44e412",
+      "semanticFix": false,
+      "canonicalSHA256": "946daaf84f932e285e16eb3c5831a4c11d3ecc08fd7f9da34258bd708a44e412",
+      "outputSHA256": "0e235e6eace850d2573bb11a321f773d85f630dff95fe9372e589ea21e9c5b6f",
+      "bytes": 22936
+    },
+    {
+      "source": "metrics-card-BbR38Ek2.js",
+      "output": "metrics-card-BbR38Ek2-estate-604385b92ee0-944eadf8.js",
+      "originalSHA256": "944eadf8ee04089748b101d92b2ec3621a0a5f089dae86aff4eed2aa8784a463",
+      "semanticFix": false,
+      "canonicalSHA256": "944eadf8ee04089748b101d92b2ec3621a0a5f089dae86aff4eed2aa8784a463",
+      "outputSHA256": "2de030c52c5cedaca17ccbfd34215c0bb64ee5503abc3c52a64d68313258da24",
+      "bytes": 3242
+    },
+    {
+      "source": "model-C-zKzXm4.js",
+      "output": "model-C-zKzXm4-estate-604385b92ee0-02484429.js",
+      "originalSHA256": "02484429bfe1ea2e521cb19e956a05cd32046a5b52f984de0e50a2deb2bd12da",
+      "semanticFix": false,
+      "canonicalSHA256": "02484429bfe1ea2e521cb19e956a05cd32046a5b52f984de0e50a2deb2bd12da",
+      "outputSHA256": "6bfc2a465b49cea60ec163bb952c2c5b76d5ae676bbdbf5ecc169623a0a4e94c",
+      "bytes": 47510
+    },
+    {
+      "source": "money-view-WAwQYe7M.js",
+      "output": "money-view-WAwQYe7M-estate-604385b92ee0-f8d47b90.js",
+      "originalSHA256": "f8d47b90268de9a198e565ac3c28db36b43648add13a421c097c91bd8a25c128",
+      "semanticFix": false,
+      "canonicalSHA256": "f8d47b90268de9a198e565ac3c28db36b43648add13a421c097c91bd8a25c128",
+      "outputSHA256": "82cd922e4e4a0471886c8e38ff82fb73a85bfb352a3e9b6d5cc79d3dd87503a1",
+      "bytes": 267822
+    },
+    {
+      "source": "notion-card-D0_R9a0f.js",
+      "output": "notion-card-D0_R9a0f-estate-604385b92ee0-1543028e.js",
+      "originalSHA256": "1543028e8b9b0388221e34a1dc356c28b64a0d2b705f1a12b60b881baea4acd2",
+      "semanticFix": false,
+      "canonicalSHA256": "1543028e8b9b0388221e34a1dc356c28b64a0d2b705f1a12b60b881baea4acd2",
+      "outputSHA256": "564ea856ff5894ca82aed120708a6025ba0d5f229e9258a97c0211a0052c1ed3",
+      "bytes": 3059
+    },
+    {
+      "source": "notion-port-DYCTFh27.js",
+      "output": "notion-port-DYCTFh27-estate-604385b92ee0-e9bbe3d6.js",
+      "originalSHA256": "e9bbe3d68b8434759d2c73661c33536521f8abf417cc73166adafd7b0d58b663",
+      "semanticFix": false,
+      "canonicalSHA256": "e9bbe3d68b8434759d2c73661c33536521f8abf417cc73166adafd7b0d58b663",
+      "outputSHA256": "51e557b4e9b21b5abc9262a267df7727de43e2d94cf32be803e777c39c764153",
+      "bytes": 1948
+    },
+    {
+      "source": "offline-readiness-card-CqbiwcNr.js",
+      "output": "offline-readiness-card-CqbiwcNr-estate-604385b92ee0-e918ed3e.js",
+      "originalSHA256": "e918ed3e2bfb13e5e912a129a42a9b30c69f93e57656f01a06a80791cc7a57c8",
+      "semanticFix": false,
+      "canonicalSHA256": "e918ed3e2bfb13e5e912a129a42a9b30c69f93e57656f01a06a80791cc7a57c8",
+      "outputSHA256": "d81feb7f51ca891adf2ee511d033dce5fd5778d57ec5ec7d6dd7fbca445f9adf",
+      "bytes": 19715
+    },
+    {
+      "source": "page-chrome-DSyclpxI.js",
+      "output": "page-chrome-DSyclpxI-estate-604385b92ee0-839227f8.js",
+      "originalSHA256": "3c433d1c8d243a1f67273c1654648a4641f4a0308807bb145e30a9b9e9971f43",
+      "semanticFix": true,
+      "canonicalSHA256": "839227f8fea015d94d9b1062502aef653233228fe97b5acddab421faf58b5f28",
+      "outputSHA256": "9bc39aa0922c1b4be67734e176902b0a4aba86335244b95ba62b117deca25684",
+      "bytes": 54049
+    },
+    {
+      "source": "page-ydUsDuIA.js",
+      "output": "page-ydUsDuIA-estate-604385b92ee0-2742bea4.js",
+      "originalSHA256": "2742bea4242c8f201b42ec8aecbed8dce96f231bfc82aa3a9bd77d95478ea71b",
+      "semanticFix": false,
+      "canonicalSHA256": "2742bea4242c8f201b42ec8aecbed8dce96f231bfc82aa3a9bd77d95478ea71b",
+      "outputSHA256": "92b11525d3f2df733ee06c5e13f0c1f1e8e959efef6032d536185af0fd12aa60",
+      "bytes": 20534
+    },
+    {
+      "source": "pagoda-grid-CLMTjxze.js",
+      "output": "pagoda-grid-CLMTjxze-estate-604385b92ee0-db9f3b59.js",
+      "originalSHA256": "db9f3b5948a73269597bd92bdf58cf1e196a35097c508c5f56c1336a1c434981",
+      "semanticFix": false,
+      "canonicalSHA256": "db9f3b5948a73269597bd92bdf58cf1e196a35097c508c5f56c1336a1c434981",
+      "outputSHA256": "eb664b66d99154a58ccc290516e23bf01fbee415016646824f5250818c506a15",
+      "bytes": 58822
+    },
+    {
+      "source": "paste-lines-DkylKTa9.js",
+      "output": "paste-lines-DkylKTa9-estate-604385b92ee0-adc98cb1.js",
+      "originalSHA256": "adc98cb19eef7997efe688a4953036d21fed855440a18c8c8ee9d0670e214b83",
+      "semanticFix": false,
+      "canonicalSHA256": "adc98cb19eef7997efe688a4953036d21fed855440a18c8c8ee9d0670e214b83",
+      "outputSHA256": "397dedee37c6e922a7ee06815deb1c8cdc3187b8731cf6c27f88a297a932a8e2",
+      "bytes": 24379
+    },
+    {
+      "source": "phrase-browser-BwR2Fb5J.js",
+      "output": "phrase-browser-BwR2Fb5J-estate-604385b92ee0-4488a417.js",
+      "originalSHA256": "4488a417ed59903c2611895d18f567890b2b08c81e09700dc1c06f1f06f17339",
+      "semanticFix": false,
+      "canonicalSHA256": "4488a417ed59903c2611895d18f567890b2b08c81e09700dc1c06f1f06f17339",
+      "outputSHA256": "8d12ca31b14ef71dc3afa5d89f4cd298a5b2922eda86c24a98415cdbd20bd800",
+      "bytes": 10613
+    },
+    {
+      "source": "postcards-panel-GUL0VF2s.js",
+      "output": "postcards-panel-GUL0VF2s-estate-604385b92ee0-38adbaa3.js",
+      "originalSHA256": "38adbaa32466aee7b9a2e9b15cd1cb5b0d25fc69ddb0158e6fa266a30dff00a9",
+      "semanticFix": false,
+      "canonicalSHA256": "38adbaa32466aee7b9a2e9b15cd1cb5b0d25fc69ddb0158e6fa266a30dff00a9",
+      "outputSHA256": "a8fcef961ef759e74e834752dc2d2942fe52b4f3b33cb78fc2dccd86bef96087",
+      "bytes": 4811
+    },
+    {
+      "source": "prefs-DSS1s72f.js",
+      "output": "prefs-DSS1s72f-estate-604385b92ee0-32991ef4.js",
+      "originalSHA256": "32991ef4b98e6a0fa7d7afb24fcc8f236249bcc4faa9c3c6dfbc8f6e551d9b1d",
+      "semanticFix": false,
+      "canonicalSHA256": "32991ef4b98e6a0fa7d7afb24fcc8f236249bcc4faa9c3c6dfbc8f6e551d9b1d",
+      "outputSHA256": "3c3c338b4ee06c90ad00b61abc98ba6f1978de07a79b7958fde4faf28216f25b",
+      "bytes": 29444
+    },
+    {
+      "source": "prompts-card-BsUD5O0L.js",
+      "output": "prompts-card-BsUD5O0L-estate-604385b92ee0-8d834b5d.js",
+      "originalSHA256": "8d834b5daf25e32aba919cb5cf6cd95776fd520804315f76cb4411bbde039f67",
+      "semanticFix": false,
+      "canonicalSHA256": "8d834b5daf25e32aba919cb5cf6cd95776fd520804315f76cb4411bbde039f67",
+      "outputSHA256": "4b00f5eb922efff1f5270004f9e4884c69fd91c7a483dc82ac6bef034604c78c",
+      "bytes": 3144
+    },
+    {
+      "source": "quote-wall-Wfi5-1vI.js",
+      "output": "quote-wall-Wfi5-1vI-estate-604385b92ee0-4772d16c.js",
+      "originalSHA256": "4772d16c8f9d1fc00ca13bf5cdd20bcba2cdd8206d3b6ce61dfd68a4b01a1f01",
+      "semanticFix": false,
+      "canonicalSHA256": "4772d16c8f9d1fc00ca13bf5cdd20bcba2cdd8206d3b6ce61dfd68a4b01a1f01",
+      "outputSHA256": "ae686b93588cd5bc5312c08cdf2c1e5ba31ec04f6165492574b7f0d4beabd36d",
+      "bytes": 7098
+    },
+    {
+      "source": "quotes-S-mZp5Y5.js",
+      "output": "quotes-S-mZp5Y5-estate-604385b92ee0-d8bb3b1d.js",
+      "originalSHA256": "d8bb3b1d8996dd265b02580209406eaee735570528a5a0b2b67f70f378c4554e",
+      "semanticFix": false,
+      "canonicalSHA256": "d8bb3b1d8996dd265b02580209406eaee735570528a5a0b2b67f70f378c4554e",
+      "outputSHA256": "b9f41a007797d0986db802aa5d563ae11df0e04df6126217a6c58e9635878887",
+      "bytes": 5962
+    },
+    {
+      "source": "reading-card-Zw5tepUI.js",
+      "output": "reading-card-Zw5tepUI-estate-604385b92ee0-8b145761.js",
+      "originalSHA256": "8b1457614f6ad1acf3bb6b33bec5b105377f00101a518a4592eda73c0229fbdb",
+      "semanticFix": false,
+      "canonicalSHA256": "8b1457614f6ad1acf3bb6b33bec5b105377f00101a518a4592eda73c0229fbdb",
+      "outputSHA256": "3a9c264732838a9981550b29c8f14d9d25a715a4143c75c816642627f5bc7ee0",
+      "bytes": 12473
+    },
+    {
+      "source": "reading-to-workspace-CsVd013L.js",
+      "output": "reading-to-workspace-CsVd013L-estate-604385b92ee0-a38386f1.js",
+      "originalSHA256": "a38386f179e6474a312557a5986948df784d35647e4d55c758d1969a5f168b21",
+      "semanticFix": false,
+      "canonicalSHA256": "a38386f179e6474a312557a5986948df784d35647e4d55c758d1969a5f168b21",
+      "outputSHA256": "1c70b9f446d62d23d5478ac363e9b122f9a5c4352d5940c79ac631dd1e84e623",
+      "bytes": 2176
+    },
+    {
+      "source": "record-book-Ccz7Zfbh.js",
+      "output": "record-book-Ccz7Zfbh-estate-604385b92ee0-edd7d5dd.js",
+      "originalSHA256": "edd7d5dd1892e4c2faaa56b25212e5fb9b4994fb3b425a454ef0335e3e105669",
+      "semanticFix": false,
+      "canonicalSHA256": "edd7d5dd1892e4c2faaa56b25212e5fb9b4994fb3b425a454ef0335e3e105669",
+      "outputSHA256": "474f637066f014870d6070dfd413a8663aada8fd75bc0da3ad6b0c3237a14546",
+      "bytes": 10013
+    },
+    {
+      "source": "record-context-kBZvbenw.js",
+      "output": "record-context-kBZvbenw-estate-604385b92ee0-c45339e4.js",
+      "originalSHA256": "c45339e4331971a221deacbbac16dc8aa2ec9d1ba71e83b9d500e1e7bffc6937",
+      "semanticFix": false,
+      "canonicalSHA256": "c45339e4331971a221deacbbac16dc8aa2ec9d1ba71e83b9d500e1e7bffc6937",
+      "outputSHA256": "c55031b805133591c4a1535a8ee4e9077d18e715bc1d157c06edd64e1ce646a4",
+      "bytes": 3057
+    },
+    {
+      "source": "records-Bs0r1Zxl.js",
+      "output": "records-Bs0r1Zxl-estate-604385b92ee0-50ddf687.js",
+      "originalSHA256": "50ddf687bb5ee0b602898a2c5b2000c05c5cd28aae56ffda880fe182cd5bef5e",
+      "semanticFix": false,
+      "canonicalSHA256": "50ddf687bb5ee0b602898a2c5b2000c05c5cd28aae56ffda880fe182cd5bef5e",
+      "outputSHA256": "4ad79f2a9c80621b8a8d337230129d2b1bc040ef49d2bcf8587e21f10cb1a865",
+      "bytes": 727
+    },
+    {
+      "source": "reel-panel--EKUzI8s.js",
+      "output": "reel-panel--EKUzI8s-estate-604385b92ee0-9a32d803.js",
+      "originalSHA256": "9a32d80336537c4ed29c90d9831d6eb3fc4c9ca9e473f9283610155203eb4e18",
+      "semanticFix": false,
+      "canonicalSHA256": "9a32d80336537c4ed29c90d9831d6eb3fc4c9ca9e473f9283610155203eb4e18",
+      "outputSHA256": "10ee8696f88da6adbe42c71c965cdc66662588ac8c2e67a855320118cab778ee",
+      "bytes": 13440
+    },
+    {
+      "source": "reference-drawer-oykafIVj.js",
+      "output": "reference-drawer-oykafIVj-estate-604385b92ee0-3000aa18.js",
+      "originalSHA256": "3000aa18210c93171956c3578f0c93a31f10541618c97ddaf2a12ec00065d754",
+      "semanticFix": false,
+      "canonicalSHA256": "3000aa18210c93171956c3578f0c93a31f10541618c97ddaf2a12ec00065d754",
+      "outputSHA256": "3755ac5fc9917fda22257936ebd59991b839ddfb23c0f129b5863a2fee540cd6",
+      "bytes": 4613
+    },
+    {
+      "source": "registry-BIbbqJlY.js",
+      "output": "registry-BIbbqJlY-estate-604385b92ee0-75f7784f.js",
+      "originalSHA256": "75f7784f9a945ea30e8946597aaf03665157b10c771517c8c60599ae3bad6d0e",
+      "semanticFix": false,
+      "canonicalSHA256": "75f7784f9a945ea30e8946597aaf03665157b10c771517c8c60599ae3bad6d0e",
+      "outputSHA256": "cefeeb792f7cc7680472de7bb5f94cee6e1d4bdcf8aa1090b25d2a1859b47297",
+      "bytes": 11464
+    },
+    {
+      "source": "relation-candidates-d0fa0c0ab7be.js",
+      "output": "relation-candidates-d0fa0c0ab7be.js",
+      "originalSHA256": null,
+      "semanticFix": true,
+      "canonicalSHA256": "d0fa0c0ab7bed5aaf9479bb804eabed68933dd091f35af782c45576817521bd7",
+      "outputSHA256": "d0fa0c0ab7bed5aaf9479bb804eabed68933dd091f35af782c45576817521bd7",
+      "bytes": 270
+    },
+    {
+      "source": "remind-DgLsne2K.js",
+      "output": "remind-DgLsne2K-estate-604385b92ee0-8ade64c2.js",
+      "originalSHA256": "8ade64c2c2236c5224df8954c2b19f1a12130379ce2f9ed1c0080ac31da2150b",
+      "semanticFix": false,
+      "canonicalSHA256": "8ade64c2c2236c5224df8954c2b19f1a12130379ce2f9ed1c0080ac31da2150b",
+      "outputSHA256": "16799413a9ee2fdfeafa7b2d6616b0612f6281a112958a5a52cdd887f71f3d91",
+      "bytes": 2651
+    },
+    {
+      "source": "room-DXBbTkzY.js",
+      "output": "room-DXBbTkzY-estate-604385b92ee0-f382d3f0.js",
+      "originalSHA256": "f86f8bf2633ef02835a25702aca31c5c1520fe12ceef0cd58b3ae28ac70e9ac7",
+      "semanticFix": true,
+      "canonicalSHA256": "f382d3f05d94b4777e2c0e05a6b56dd44271e5b59dde46ddbc163f0f1bd86aa9",
+      "outputSHA256": "e74c80dc6a6563a3dd829d415a12089a893e6897eb023ff7c948de04cc06bcf9",
+      "bytes": 172789
+    },
+    {
+      "source": "runner-BMtiEd8V.js",
+      "output": "runner-BMtiEd8V-estate-604385b92ee0-07f9b476.js",
+      "originalSHA256": "07f9b476a4e286b63825e4330561e8f73944daa580df2547bebac3f2c36eff71",
+      "semanticFix": false,
+      "canonicalSHA256": "07f9b476a4e286b63825e4330561e8f73944daa580df2547bebac3f2c36eff71",
+      "outputSHA256": "0478d3b0c6e72f0d7af15168e6f01d883d3b6ca1dda5746a24c6a8898e989536",
+      "bytes": 18980
+    },
+    {
+      "source": "schedule-card-xTrYDrET.js",
+      "output": "schedule-card-xTrYDrET-estate-604385b92ee0-cb1d3d81.js",
+      "originalSHA256": "cb1d3d810dae17b794ffc1c870d59b1092dc2f038dce3300fb5955fe17ac62df",
+      "semanticFix": false,
+      "canonicalSHA256": "cb1d3d810dae17b794ffc1c870d59b1092dc2f038dce3300fb5955fe17ac62df",
+      "outputSHA256": "d164ad8fc5c2ae09a4f90aa94c9a3614ada8ba0be4f6d3eb686246ae7670d8b6",
+      "bytes": 3893
+    },
+    {
+      "source": "scores-BWZMT0SW.js",
+      "output": "scores-BWZMT0SW-estate-604385b92ee0-f6efc917.js",
+      "originalSHA256": "f6efc917a8f830dabb4bb7994954231fb15076909097d49c19dd09bb9205461d",
+      "semanticFix": false,
+      "canonicalSHA256": "f6efc917a8f830dabb4bb7994954231fb15076909097d49c19dd09bb9205461d",
+      "outputSHA256": "586edb8ddaedbecd198b73eaa35882daf77f1ecdaa116bcd8da6aa6776deb8e8",
+      "bytes": 39819
+    },
+    {
+      "source": "search-text-BIO0UOn4.js",
+      "output": "search-text-BIO0UOn4-estate-604385b92ee0-e9d00041.js",
+      "originalSHA256": "e9d00041df0213dc3bfea8c5f877662ee311a029f8ac047d967a50070a3f67be",
+      "semanticFix": false,
+      "canonicalSHA256": "e9d00041df0213dc3bfea8c5f877662ee311a029f8ac047d967a50070a3f67be",
+      "outputSHA256": "04db88cb3d6b62095e24dfcab7696e9081ab4074b56e6d4b632a0c14fb2c2d71",
+      "bytes": 1967
+    },
+    {
+      "source": "seasonal-art-BmZzcKkS.js",
+      "output": "seasonal-art-BmZzcKkS-estate-604385b92ee0-7a628e31.js",
+      "originalSHA256": "7a628e31148921eeac23c13b1b00f31b7e8d929927d65cd28c5abf3d84089178",
+      "semanticFix": false,
+      "canonicalSHA256": "7a628e31148921eeac23c13b1b00f31b7e8d929927d65cd28c5abf3d84089178",
+      "outputSHA256": "9bd75e4aca575283bf9abd7d111aed63654077cddcbe5bc01845aceddca26557",
+      "bytes": 3430
+    },
+    {
+      "source": "select-Cymtx173.js",
+      "output": "select-Cymtx173-estate-604385b92ee0-1ef46214.js",
+      "originalSHA256": "1ef462146bb13e06856329bf43230b79e2ea240f706b502c29013d5f5ebba878",
+      "semanticFix": false,
+      "canonicalSHA256": "1ef462146bb13e06856329bf43230b79e2ea240f706b502c29013d5f5ebba878",
+      "outputSHA256": "8b8638a47ce666141a385ecc4d51222dc9280d7f00f02e77155df50f868a5437",
+      "bytes": 3358
+    },
+    {
+      "source": "selection-bar-Blvpz13m.js",
+      "output": "selection-bar-Blvpz13m-estate-604385b92ee0-df082a43.js",
+      "originalSHA256": "df082a43c3df0fce240442fa79bdfcbd1bf72c922a2274a3becfc1ac799eeb31",
+      "semanticFix": false,
+      "canonicalSHA256": "df082a43c3df0fce240442fa79bdfcbd1bf72c922a2274a3becfc1ac799eeb31",
+      "outputSHA256": "e99c52f17d7278734a439b4260960821d3bf1225861c047fe03a17c60afbaca9",
+      "bytes": 8787
+    },
+    {
+      "source": "service-BImGMSIu.js",
+      "output": "service-BImGMSIu-estate-604385b92ee0-04d7e0a1.js",
+      "originalSHA256": "04d7e0a16ca8f12773efdf589da832bbd28be40faba2a7579d9f95dacec85bb6",
+      "semanticFix": false,
+      "canonicalSHA256": "04d7e0a16ca8f12773efdf589da832bbd28be40faba2a7579d9f95dacec85bb6",
+      "outputSHA256": "0fae0cafc353e729e09176e6a2f998e1589ca73cfebcfb570bd004db92091c73",
+      "bytes": 12053
+    },
+    {
+      "source": "settings-awake-C1sKTgfj.js",
+      "output": "settings-awake-C1sKTgfj-estate-604385b92ee0-034e0c69.js",
+      "originalSHA256": "034e0c69fdaf60dda209cefbf5d4538cbeb3bc6493f948399613ee98d0068dd4",
+      "semanticFix": false,
+      "canonicalSHA256": "034e0c69fdaf60dda209cefbf5d4538cbeb3bc6493f948399613ee98d0068dd4",
+      "outputSHA256": "2cf5df06168c7b7fb0d49d23a6fb781b1a2a1dfc67396bbb68d857a4f5a241f7",
+      "bytes": 1958
+    },
+    {
+      "source": "settings-door-CIKltU11.js",
+      "output": "settings-door-CIKltU11-estate-604385b92ee0-77c6eac0.js",
+      "originalSHA256": "77c6eac004ae817bca701ce65561aa66a74c46228dcc04897a89a15d4030936a",
+      "semanticFix": false,
+      "canonicalSHA256": "77c6eac004ae817bca701ce65561aa66a74c46228dcc04897a89a15d4030936a",
+      "outputSHA256": "6d1ac20bdecfd070a1d2c7662c9a18c6820c452fb6aaa13c1d867557dbc79751",
+      "bytes": 6011
+    },
+    {
+      "source": "settings-geo-B-Z1I0jF.js",
+      "output": "settings-geo-B-Z1I0jF-estate-604385b92ee0-df7bc1d0.js",
+      "originalSHA256": "df7bc1d0cf99430704dfe3bf8adc4959a1f3ce6b09df25815673db50eb17cc24",
+      "semanticFix": false,
+      "canonicalSHA256": "df7bc1d0cf99430704dfe3bf8adc4959a1f3ce6b09df25815673db50eb17cc24",
+      "outputSHA256": "7f5199b6bcd6fca1242922a288e33287d1d9c4fcc669f9c076b2945d28eaef7f",
+      "bytes": 23679
+    },
+    {
+      "source": "settings-glass-By434806.js",
+      "output": "settings-glass-By434806-estate-604385b92ee0-a1d62d28.js",
+      "originalSHA256": "a1d62d282ee86345c0b8234b77684e65a3e832b98b3b383212d898de28aae0aa",
+      "semanticFix": false,
+      "canonicalSHA256": "a1d62d282ee86345c0b8234b77684e65a3e832b98b3b383212d898de28aae0aa",
+      "outputSHA256": "5cbe3f76053b375b3afae739e6df0b6e2e0a8ef43c9df9a0f45971449fa86f42",
+      "bytes": 14256
+    },
+    {
+      "source": "settings-notify-BB1c0f5a.js",
+      "output": "settings-notify-BB1c0f5a-estate-604385b92ee0-a0508301.js",
+      "originalSHA256": "a0508301c60fa25b9f0341b6381f280637e0b8da6f2f5ce37cb710e1227fcee9",
+      "semanticFix": false,
+      "canonicalSHA256": "a0508301c60fa25b9f0341b6381f280637e0b8da6f2f5ce37cb710e1227fcee9",
+      "outputSHA256": "139ac7c379e4dc3ce32e1e0ec0417746c2fb7bd87a78e6316968563952572b39",
+      "bytes": 7229
+    },
+    {
+      "source": "shelf-DEpSHJPb.js",
+      "output": "shelf-DEpSHJPb-estate-604385b92ee0-240cd4b5.js",
+      "originalSHA256": "240cd4b59162451bd62dab335432a6c109218aab254f5143a7fa5a15327a231b",
+      "semanticFix": false,
+      "canonicalSHA256": "240cd4b59162451bd62dab335432a6c109218aab254f5143a7fa5a15327a231b",
+      "outputSHA256": "348200628c21f340074a6f3df32b37c98aa04f90b7f1f00b0b82674d9faa5a0f",
+      "bytes": 3146
+    },
+    {
+      "source": "shell-extras-BkCc4Lel.js",
+      "output": "shell-extras-BkCc4Lel-estate-604385b92ee0-9ae0eac6.js",
+      "originalSHA256": "9ae0eac68416aebad8f43ad54f932499980aff268ab8eec3122d88e1971b4485",
+      "semanticFix": false,
+      "canonicalSHA256": "9ae0eac68416aebad8f43ad54f932499980aff268ab8eec3122d88e1971b4485",
+      "outputSHA256": "a35a0990de135000a646ed6be89be9f93642a1b66f9baeb27d132e8544a33a06",
+      "bytes": 5333
+    },
+    {
+      "source": "shell-ops-Co0qxk4g.js",
+      "output": "shell-ops-Co0qxk4g-estate-604385b92ee0-03fdc737.js",
+      "originalSHA256": "03fdc73738cdf9727d0488ffc6073ea10b692cda8543c8c8a4c36ab5b16f5b7e",
+      "semanticFix": false,
+      "canonicalSHA256": "03fdc73738cdf9727d0488ffc6073ea10b692cda8543c8c8a4c36ab5b16f5b7e",
+      "outputSHA256": "7df5d925175060da31c70cac01351ee8351cddf7f13842be9559c7eeb2a91387",
+      "bytes": 10957
+    },
+    {
+      "source": "shell-tools-BMr7BNcb.js",
+      "output": "shell-tools-BMr7BNcb-estate-604385b92ee0-0bfacb53.js",
+      "originalSHA256": "0bfacb53cb353c91041528969cc9057b0b1b8df4ce12dd7f79b313e6d2cdd8cb",
+      "semanticFix": false,
+      "canonicalSHA256": "0bfacb53cb353c91041528969cc9057b0b1b8df4ce12dd7f79b313e6d2cdd8cb",
+      "outputSHA256": "5cdd012897a52bb28b02ffff8ce4500edc3aafabc106676c483776dbf4639da9",
+      "bytes": 64724
+    },
+    {
+      "source": "skipped-files-BK86LB8A.js",
+      "output": "skipped-files-BK86LB8A-estate-604385b92ee0-e0303611.js",
+      "originalSHA256": "e03036119d1bd1dcadc9828aee45a59922133b859c0499873735e540599d4c3b",
+      "semanticFix": false,
+      "canonicalSHA256": "e03036119d1bd1dcadc9828aee45a59922133b859c0499873735e540599d4c3b",
+      "outputSHA256": "7f60c92839a8843693a8636145e7a1ddb53af709e6d9fba642722e702c3e85d6",
+      "bytes": 2004
+    },
+    {
+      "source": "speech-controls-B-qqd0bX.js",
+      "output": "speech-controls-B-qqd0bX-estate-604385b92ee0-abd856ff.js",
+      "originalSHA256": "abd856ff81948c4aa1888b7554d830aa935d34368dcf74c92232c749bedfddf6",
+      "semanticFix": false,
+      "canonicalSHA256": "abd856ff81948c4aa1888b7554d830aa935d34368dcf74c92232c749bedfddf6",
+      "outputSHA256": "100088eb4caf706180a60580397549bf80bcdd07489458e862b51df401e43ede",
+      "bytes": 7444
+    },
+    {
+      "source": "speech-prefs-DPQqnMhu.js",
+      "output": "speech-prefs-DPQqnMhu-estate-604385b92ee0-31ce13b9.js",
+      "originalSHA256": "31ce13b91a8a10a86b0fec22396ee3bd4506efb6e866e12c9bf98f21a5aaf181",
+      "semanticFix": false,
+      "canonicalSHA256": "31ce13b91a8a10a86b0fec22396ee3bd4506efb6e866e12c9bf98f21a5aaf181",
+      "outputSHA256": "10d1c25b525663ac9bb0f7c230ebaa6940c4c8ac93863623bf843e8c1b3c0731",
+      "bytes": 504
+    },
+    {
+      "source": "storage-DWLAH0yr.js",
+      "output": "storage-DWLAH0yr-estate-604385b92ee0-bef7fee9.js",
+      "originalSHA256": "bef7fee93ad3c85b9ab56ae151799ab80207d7cdfb22fae2c9efa8c3799e9a79",
+      "semanticFix": false,
+      "canonicalSHA256": "bef7fee93ad3c85b9ab56ae151799ab80207d7cdfb22fae2c9efa8c3799e9a79",
+      "outputSHA256": "a75a700cf506d879d7804daa9aed04e976d4ce8fe3686f65532c7b86703e8fba",
+      "bytes": 40597
+    },
+    {
+      "source": "store-DGvpHu4I.js",
+      "output": "store-DGvpHu4I-estate-604385b92ee0-9cb4730d.js",
+      "originalSHA256": "9cb4730d844c45c275d8e27477b1cf79360b7ebe2dfd6bbd9a74600433ecca74",
+      "semanticFix": false,
+      "canonicalSHA256": "9cb4730d844c45c275d8e27477b1cf79360b7ebe2dfd6bbd9a74600433ecca74",
+      "outputSHA256": "8047fac30a7b74efe3cbe7db37edab954c8d6fb530dd0c42552a5f87d7594f96",
+      "bytes": 46879
+    },
+    {
+      "source": "strings-BupVBUcZ.js",
+      "output": "strings-BupVBUcZ-estate-604385b92ee0-863ed9c9.js",
+      "originalSHA256": "863ed9c99348ce8fd4cc454d252c59dc45f10fcfe95be30e55ec8a4a60c3cb6a",
+      "semanticFix": false,
+      "canonicalSHA256": "863ed9c99348ce8fd4cc454d252c59dc45f10fcfe95be30e55ec8a4a60c3cb6a",
+      "outputSHA256": "63fa7ed854dc8be792a4452eeb06282b645abd942d7df72b955f4adb67de25f3",
+      "bytes": 144718
+    },
+    {
+      "source": "study-course-DgyGUCQz.js",
+      "output": "study-course-DgyGUCQz-estate-604385b92ee0-71cf71b8.js",
+      "originalSHA256": "71cf71b8abc90039c0ff5f75862cc07ee7f41f130700d31eb2bbc938f8dcf7d7",
+      "semanticFix": false,
+      "canonicalSHA256": "71cf71b8abc90039c0ff5f75862cc07ee7f41f130700d31eb2bbc938f8dcf7d7",
+      "outputSHA256": "d0f59ba1657bcc5e03db186d9aa934381dc5df3a55229ec2785b1886c9e6314d",
+      "bytes": 48377
+    },
+    {
+      "source": "study-data-BRzAHNCk.js",
+      "output": "study-data-BRzAHNCk-estate-604385b92ee0-be3e10c7.js",
+      "originalSHA256": "be3e10c73e8080f3fe4e708aec1ebaadd7fe4901027d8442e4de190c1044e95b",
+      "semanticFix": false,
+      "canonicalSHA256": "be3e10c73e8080f3fe4e708aec1ebaadd7fe4901027d8442e4de190c1044e95b",
+      "outputSHA256": "ebf171514a877504b283028094d00a2aaea3d483bcc63097178e846f83edbdca",
+      "bytes": 34317
+    },
+    {
+      "source": "study-home-PwZ5bx5K.js",
+      "output": "study-home-PwZ5bx5K-estate-604385b92ee0-7ef1babf.js",
+      "originalSHA256": "7ef1babf12883a88c549200ebb958fbcfeb073ea4927313e4317238fddbb2913",
+      "semanticFix": false,
+      "canonicalSHA256": "7ef1babf12883a88c549200ebb958fbcfeb073ea4927313e4317238fddbb2913",
+      "outputSHA256": "a6a8361e81b6469c123d7ea5e8d0d5dad67e2b4475114e5d3fb8a76faa4d098d",
+      "bytes": 155842
+    },
+    {
+      "source": "syllabus-card-RrhmoB0Z.js",
+      "output": "syllabus-card-RrhmoB0Z-estate-604385b92ee0-f9b3e56e.js",
+      "originalSHA256": "f9b3e56ef5bbe7d2774d26a7dfd7db0cdffb8659b642c00fee3a29d5a3187307",
+      "semanticFix": false,
+      "canonicalSHA256": "f9b3e56ef5bbe7d2774d26a7dfd7db0cdffb8659b642c00fee3a29d5a3187307",
+      "outputSHA256": "2ebee36570534c54247ede4e72e7b0272fb5082a7fb52a0a05673b7deb7d2f5f",
+      "bytes": 2736
+    },
+    {
+      "source": "sync-panel-DEE5Z2KC.js",
+      "output": "sync-panel-DEE5Z2KC-estate-604385b92ee0-4ef4fc55.js",
+      "originalSHA256": "4ef4fc55582118fb733568f721eb5e3bff8119622354cbd1dd4306a66f14d0a2",
+      "semanticFix": false,
+      "canonicalSHA256": "4ef4fc55582118fb733568f721eb5e3bff8119622354cbd1dd4306a66f14d0a2",
+      "outputSHA256": "1cb095820957b833561b180d95363675ea35ad5a9fddf09f7accdf4e136df018",
+      "bytes": 16865
+    },
+    {
+      "source": "sync-switch-hdoX2uGt.js",
+      "output": "sync-switch-hdoX2uGt-estate-604385b92ee0-13818172.js",
+      "originalSHA256": "13818172c4c428c73b229cd3afdad47d5776856da731079c5e0c062f580444ca",
+      "semanticFix": false,
+      "canonicalSHA256": "13818172c4c428c73b229cd3afdad47d5776856da731079c5e0c062f580444ca",
+      "outputSHA256": "6fe043a4313ef6de494121053bb40f0eb9b9fd1055ca6c17d133e90d081249a7",
+      "bytes": 321
+    },
+    {
+      "source": "tab-lease-banner-BVHT4eJN.js",
+      "output": "tab-lease-banner-BVHT4eJN-estate-604385b92ee0-336efcb7.js",
+      "originalSHA256": "336efcb7fe9d072e541c43ae7a37f98dbff402d40ac5cec946c2cffdb1a8dfb7",
+      "semanticFix": false,
+      "canonicalSHA256": "336efcb7fe9d072e541c43ae7a37f98dbff402d40ac5cec946c2cffdb1a8dfb7",
+      "outputSHA256": "f2a02bcd9cac05ced68ea7ca2f92ab23ef97c08863c4baf44b17a370d46795f2",
+      "bytes": 3751
+    },
+    {
+      "source": "task-status-BhLh3d_V.js",
+      "output": "task-status-BhLh3d_V-estate-604385b92ee0-464e1d13.js",
+      "originalSHA256": "464e1d13e660e6a4a9da1426256b3f2f0c6623b298d3efaa8e008e8684234943",
+      "semanticFix": false,
+      "canonicalSHA256": "464e1d13e660e6a4a9da1426256b3f2f0c6623b298d3efaa8e008e8684234943",
+      "outputSHA256": "e4c886633f4a5be874a400cc628f34fe1cdb96c8943a7156160aa8078f271821",
+      "bytes": 5568
+    },
+    {
+      "source": "taught-DBQekPhq.js",
+      "output": "taught-DBQekPhq-estate-604385b92ee0-5ae046c8.js",
+      "originalSHA256": "5ae046c8504093d0da49e60b9e3ce3daef7370b66c52d22beea6b1fd7fecd602",
+      "semanticFix": false,
+      "canonicalSHA256": "5ae046c8504093d0da49e60b9e3ce3daef7370b66c52d22beea6b1fd7fecd602",
+      "outputSHA256": "5c1a463e6b36621fce811ca8f26e13fe41d4d4fe8f1988854bb6bbfc08cbdbef",
+      "bytes": 2555
+    },
+    {
+      "source": "tea-brewing-Cc3FjgoC.js",
+      "output": "tea-brewing-Cc3FjgoC-estate-604385b92ee0-17bb8d97.js",
+      "originalSHA256": "17bb8d97361613bca1c76fbc8c4ce7d42b2bd89d610039282bf902f622956faa",
+      "semanticFix": false,
+      "canonicalSHA256": "17bb8d97361613bca1c76fbc8c4ce7d42b2bd89d610039282bf902f622956faa",
+      "outputSHA256": "410233c1b8f76cc635dc7f11018f8906e72afa55ab9c467091baab560145f95c",
+      "bytes": 8581
+    },
+    {
+      "source": "tea-chess-D5ubt1CB.js",
+      "output": "tea-chess-D5ubt1CB-estate-604385b92ee0-dc6d30e2.js",
+      "originalSHA256": "dc6d30e29acc1f4dfb6b35cfbdb951a2f6b8d190df38606d15930894adfc11c1",
+      "semanticFix": false,
+      "canonicalSHA256": "dc6d30e29acc1f4dfb6b35cfbdb951a2f6b8d190df38606d15930894adfc11c1",
+      "outputSHA256": "b051c3930fe9fdefd8e6315374ff9bd3799e4603722b74cd9b73c081b75f35e6",
+      "bytes": 63950
+    },
+    {
+      "source": "tea-go-CQh--C2a.js",
+      "output": "tea-go-CQh--C2a-estate-604385b92ee0-88050546.js",
+      "originalSHA256": "88050546d227d405fb5ab651927f95b1a2b9ed2711f47d370373ed299d314706",
+      "semanticFix": false,
+      "canonicalSHA256": "88050546d227d405fb5ab651927f95b1a2b9ed2711f47d370373ed299d314706",
+      "outputSHA256": "1ebd4472841b7f6848547bf30abdc321fd97cd9592811ec67a02e9be47b048ab",
+      "bytes": 49357
+    },
+    {
+      "source": "tea-konpira-gwrMGR7u.js",
+      "output": "tea-konpira-gwrMGR7u-estate-604385b92ee0-70d87947.js",
+      "originalSHA256": "70d87947e8037a487a48ed0cc0496e7db6f7c0b18d4cb91a1adbd286436e08dc",
+      "semanticFix": false,
+      "canonicalSHA256": "70d87947e8037a487a48ed0cc0496e7db6f7c0b18d4cb91a1adbd286436e08dc",
+      "outputSHA256": "06d3b289f9f3daff5aa76573c7b837d3c0706c6c40303e76969fcbd18bfcea40",
+      "bytes": 17354
+    },
+    {
+      "source": "tea-matcha-DJYkF9Kf.js",
+      "output": "tea-matcha-DJYkF9Kf-estate-604385b92ee0-e93b965e.js",
+      "originalSHA256": "e93b965e4c63a735b3b4074a5c0d3e1a1230a362d984968dbfad18db0e9b3a70",
+      "semanticFix": false,
+      "canonicalSHA256": "e93b965e4c63a735b3b4074a5c0d3e1a1230a362d984968dbfad18db0e9b3a70",
+      "outputSHA256": "cac5abf17b3cbd60dfe66599191a3a77a6586bef5a07725787ce89ef2fe52562",
+      "bytes": 42576
+    },
+    {
+      "source": "tea-seal-DrpzND51.js",
+      "output": "tea-seal-DrpzND51-estate-604385b92ee0-c5a63e4c.js",
+      "originalSHA256": "c5a63e4c667b67aaf8de52a0542cb22f8912c2b2e206ee6ccf4ab535660baea4",
+      "semanticFix": false,
+      "canonicalSHA256": "c5a63e4c667b67aaf8de52a0542cb22f8912c2b2e206ee6ccf4ab535660baea4",
+      "outputSHA256": "2f7fd62f8d356c9af99d56905aa3d0b3b653c0a7537fe9f28c822addf58ec72f",
+      "bytes": 5893
+    },
+    {
+      "source": "tensor-card-CEHNOVdB.js",
+      "output": "tensor-card-CEHNOVdB-estate-604385b92ee0-a5e0362f.js",
+      "originalSHA256": "a5e0362fceb956c28583cc8840210a0ff2c64f9bab5c4a5094b630c9d664cf4e",
+      "semanticFix": false,
+      "canonicalSHA256": "a5e0362fceb956c28583cc8840210a0ff2c64f9bab5c4a5094b630c9d664cf4e",
+      "outputSHA256": "3f3577cd35112a9cdc6d50e7d6996deaf40603d5f9f17b56642d1d4c778fdd49",
+      "bytes": 4151
+    },
+    {
+      "source": "text-projection-CveknlWj.js",
+      "output": "text-projection-CveknlWj-estate-604385b92ee0-b5e24280.js",
+      "originalSHA256": "b5e24280c4a48a21d89423b79d26e554d303997a222ae6af54ee732c47b99971",
+      "semanticFix": false,
+      "canonicalSHA256": "b5e24280c4a48a21d89423b79d26e554d303997a222ae6af54ee732c47b99971",
+      "outputSHA256": "1d53743c29f4611f5181c3bb40b87a7a34ec95bf7bffb561a519da7780bfad68",
+      "bytes": 6612
+    },
+    {
+      "source": "today-DZQxRqsM.js",
+      "output": "today-DZQxRqsM-estate-604385b92ee0-68cbe67f.js",
+      "originalSHA256": "68cbe67f1881cc6ae9e7c9e4212be365fcae0c5bb169dfdda1801e4f7f9d05cd",
+      "semanticFix": false,
+      "canonicalSHA256": "68cbe67f1881cc6ae9e7c9e4212be365fcae0c5bb169dfdda1801e4f7f9d05cd",
+      "outputSHA256": "749fefc433d3d827ec7137f17b7afdad08b272a65c75f9d5e85a679e993eaef2",
+      "bytes": 8636
+    },
+    {
+      "source": "together-P16DOAXc.js",
+      "output": "together-P16DOAXc-estate-604385b92ee0-f58507b0.js",
+      "originalSHA256": "f58507b07b98223d300456309db7015c5ddf1fc9e727fb7ce8ee7a30749867b1",
+      "semanticFix": false,
+      "canonicalSHA256": "f58507b07b98223d300456309db7015c5ddf1fc9e727fb7ce8ee7a30749867b1",
+      "outputSHA256": "8a651851b1a8ba1699e6284569fa3eb581ba52464d0c55004aec5fbe2d1009bf",
+      "bytes": 4095
+    },
+    {
+      "source": "toggle-CgvVZg9I.js",
+      "output": "toggle-CgvVZg9I-estate-604385b92ee0-59c00d95.js",
+      "originalSHA256": "59c00d9530929b8be387ec62c37255ab51fbce857dddd91cf83ae1621cebf33c",
+      "semanticFix": false,
+      "canonicalSHA256": "59c00d9530929b8be387ec62c37255ab51fbce857dddd91cf83ae1621cebf33c",
+      "outputSHA256": "375bb2ae12299ec266544a2cda8b4f63e7e2e59efbe2e112426bb69ce18db692",
+      "bytes": 419
+    },
+    {
+      "source": "token-cost-card-SJOJfoOL.js",
+      "output": "token-cost-card-SJOJfoOL-estate-604385b92ee0-bc7abcc4.js",
+      "originalSHA256": "bc7abcc4109ee1275867a46b4ac78270f85d58dfc51dd574573e5793eaf20e36",
+      "semanticFix": false,
+      "canonicalSHA256": "bc7abcc4109ee1275867a46b4ac78270f85d58dfc51dd574573e5793eaf20e36",
+      "outputSHA256": "3b2ed8d93ae28013d73cd72dfc24d980da9cc311f4c3bc004e1076f637a90fb8",
+      "bytes": 3737
+    },
+    {
+      "source": "tool-chip-CKrhdFnq.js",
+      "output": "tool-chip-CKrhdFnq-estate-604385b92ee0-f7138ca6.js",
+      "originalSHA256": "f7138ca6ab84980878d3724c7b073e2fb87190135561b0c91defebe21732ea7a",
+      "semanticFix": false,
+      "canonicalSHA256": "f7138ca6ab84980878d3724c7b073e2fb87190135561b0c91defebe21732ea7a",
+      "outputSHA256": "d14cfb91a880da936601c2f9c0bbb49c25b55ad31c2b619bbd818bfe69d582c8",
+      "bytes": 3249
+    },
+    {
+      "source": "tool-lang-CNQIEnKi.js",
+      "output": "tool-lang-CNQIEnKi-estate-604385b92ee0-627a8c21.js",
+      "originalSHA256": "627a8c21459db7d2b71c6c05b38ad5a60d5eb1611b92c3add55cd9458a0ba8bf",
+      "semanticFix": false,
+      "canonicalSHA256": "627a8c21459db7d2b71c6c05b38ad5a60d5eb1611b92c3add55cd9458a0ba8bf",
+      "outputSHA256": "081668a07cd0d13f9ec87ae5a069a7e83eaf7e22c2945a168b4b5a939d362d6e",
+      "bytes": 60883
+    },
+    {
+      "source": "tools-IFhAWHqO.js",
+      "output": "tools-IFhAWHqO-estate-604385b92ee0-7750fc5b.js",
+      "originalSHA256": "7750fc5b3e79a89609af8112013fb8e1b70b8cac064d63d26d12af7da5b141a2",
+      "semanticFix": false,
+      "canonicalSHA256": "7750fc5b3e79a89609af8112013fb8e1b70b8cac064d63d26d12af7da5b141a2",
+      "outputSHA256": "c65751cdc70302c6a9a6bbe8dfc67d5478b18e869371eb42999cf04b62224b46",
+      "bytes": 38093
+    },
+    {
+      "source": "travel-pack-DN3MS5-T.js",
+      "output": "travel-pack-DN3MS5-T-estate-604385b92ee0-161aaa47.js",
+      "originalSHA256": "161aaa478b1d3c3f7ff1ec74b90372187d3c34c4371fd37627748ded4e219105",
+      "semanticFix": false,
+      "canonicalSHA256": "161aaa478b1d3c3f7ff1ec74b90372187d3c34c4371fd37627748ded4e219105",
+      "outputSHA256": "2d5385491d49819417fc6a0c498f2d74d75bec8218ed9869d00a4d901b18e9ec",
+      "bytes": 9714
+    },
+    {
+      "source": "units-card-CGOd9xjI.js",
+      "output": "units-card-CGOd9xjI-estate-604385b92ee0-4105611c.js",
+      "originalSHA256": "4105611c172b9555cf58072ae0e6ef18afdc62f64b59edc4ca694947081646ee",
+      "semanticFix": false,
+      "canonicalSHA256": "4105611c172b9555cf58072ae0e6ef18afdc62f64b59edc4ca694947081646ee",
+      "outputSHA256": "df45b0c7447eb63bbabbad039efd14975f1c560ee9b22e131124697ee55ea105",
+      "bytes": 4599
+    },
+    {
+      "source": "use-game-lifecycle-CSqRLeh8.js",
+      "output": "use-game-lifecycle-CSqRLeh8-estate-604385b92ee0-45008780.js",
+      "originalSHA256": "4500878081ada23f92009aabc4a8e79eea1bb03f7559711f54b569fd1039bcf3",
+      "semanticFix": false,
+      "canonicalSHA256": "4500878081ada23f92009aabc4a8e79eea1bb03f7559711f54b569fd1039bcf3",
+      "outputSHA256": "d43e3c123768f316cb9d4422241aeaef9d2e70211347b218e5a3ee5b54ceea22",
+      "bytes": 3777
+    },
+    {
+      "source": "use-local-state-Dso4RoOi.js",
+      "output": "use-local-state-Dso4RoOi-estate-604385b92ee0-efca6b86.js",
+      "originalSHA256": "efca6b86b27cb519cb4d0b90cef674c103488792b816200cca27d38c1d85c2c4",
+      "semanticFix": false,
+      "canonicalSHA256": "efca6b86b27cb519cb4d0b90cef674c103488792b816200cca27d38c1d85c2c4",
+      "outputSHA256": "ec0d42b3d2cce309f1da7601de3cfa9ca5a3eecb818129328957c6e461061313",
+      "bytes": 3207
+    },
+    {
+      "source": "use-wake-lock-DKhPSFCm.js",
+      "output": "use-wake-lock-DKhPSFCm-estate-604385b92ee0-313711fb.js",
+      "originalSHA256": "313711fb66eaabdd6beffeb8f44f86da41d343887903437667591f5e42bb0115",
+      "semanticFix": false,
+      "canonicalSHA256": "313711fb66eaabdd6beffeb8f44f86da41d343887903437667591f5e42bb0115",
+      "outputSHA256": "e0e2351ca03adff3be12e9157020024015183fe9af81f21d0ae1b7c7a999e767",
+      "bytes": 202
+    },
+    {
+      "source": "use-workspace-palette-DiQPc4nE.js",
+      "output": "use-workspace-palette-DiQPc4nE-estate-604385b92ee0-08bc40f2.js",
+      "originalSHA256": "08bc40f2d0c2293e3738409110250eafdbc5a58e3b9529896d4ca32bb4bf6a41",
+      "semanticFix": false,
+      "canonicalSHA256": "08bc40f2d0c2293e3738409110250eafdbc5a58e3b9529896d4ca32bb4bf6a41",
+      "outputSHA256": "c175de310945d4e4b540ffb6e22d5d8efe71fa9cefe9fb9b61cc6b2d688b9eea",
+      "bytes": 5037
+    },
+    {
+      "source": "view-config-DANggktm.js",
+      "output": "view-config-DANggktm-estate-604385b92ee0-0db0652a.js",
+      "originalSHA256": "0db0652ad42cb1dcc94a483e43a5ded49b910c38cd10239741726fe73ea46457",
+      "semanticFix": false,
+      "canonicalSHA256": "0db0652ad42cb1dcc94a483e43a5ded49b910c38cd10239741726fe73ea46457",
+      "outputSHA256": "2da92bf890465dbec2fcf3c35e0311c82563111731043c69086830bd1a7529f5",
+      "bytes": 16667
+    },
+    {
+      "source": "vram-card-BOKVocIf.js",
+      "output": "vram-card-BOKVocIf-estate-604385b92ee0-5f198644.js",
+      "originalSHA256": "5f198644ecc4cbe0b4c571111ae01bd82eacc35598e025356581fb65e0dda93e",
+      "semanticFix": false,
+      "canonicalSHA256": "5f198644ecc4cbe0b4c571111ae01bd82eacc35598e025356581fb65e0dda93e",
+      "outputSHA256": "90b97ba1afa242b9ec0d4c2d09d709c50b56d474ce2d6fad22149a2f39d3fed1",
+      "bytes": 4601
+    },
+    {
+      "source": "wake-lock-0T61tT6s.js",
+      "output": "wake-lock-0T61tT6s-estate-604385b92ee0-81b74311.js",
+      "originalSHA256": "81b74311cf6ca993880a3802c8cf61987e29cfa5811f00457a771fd1578ade5d",
+      "semanticFix": false,
+      "canonicalSHA256": "81b74311cf6ca993880a3802c8cf61987e29cfa5811f00457a771fd1578ade5d",
+      "outputSHA256": "1ec452b289e800f841662e968c57452074bef05646ab3702e283433772c5537f",
+      "bytes": 1185
+    },
+    {
+      "source": "wallpaper-BH8GTspX.js",
+      "output": "wallpaper-BH8GTspX-estate-604385b92ee0-fb17abc3.js",
+      "originalSHA256": "fb17abc334967d3ed68a6839ac536ec62e78bdd5a47cc44eea8d49fbb04743d0",
+      "semanticFix": false,
+      "canonicalSHA256": "fb17abc334967d3ed68a6839ac536ec62e78bdd5a47cc44eea8d49fbb04743d0",
+      "outputSHA256": "39f6aed5a04a9e04719f42a480ec7567be59b52cf692828f6adbf583d6f401ae",
+      "bytes": 19315
+    },
+    {
+      "source": "wallpaper-catalog-DAGJdOgT.js",
+      "output": "wallpaper-catalog-DAGJdOgT-estate-604385b92ee0-b3e402ce.js",
+      "originalSHA256": "b3e402ce38cbe905998bde5ca784225e8c679903630910a057cedc29e554b3d2",
+      "semanticFix": false,
+      "canonicalSHA256": "b3e402ce38cbe905998bde5ca784225e8c679903630910a057cedc29e554b3d2",
+      "outputSHA256": "57e51a97f024570a6fe74f5d334882ccabc816ca83ad6c0eeac0fdf0bd1c4ee4",
+      "bytes": 3814
+    },
+    {
+      "source": "webllm-provider-BeaLdq3m.js",
+      "output": "webllm-provider-BeaLdq3m-estate-604385b92ee0-48673ad4.js",
+      "originalSHA256": "48673ad46bb1b64fa467d2de59667f380d1922befa5a88e1af31dbadb8efeaee",
+      "semanticFix": false,
+      "canonicalSHA256": "48673ad46bb1b64fa467d2de59667f380d1922befa5a88e1af31dbadb8efeaee",
+      "outputSHA256": "4d9d19811aa7fda3b5109432f5703b69ec06406274d09b32731a6588e7f42c53",
+      "bytes": 5262
+    },
+    {
+      "source": "windchime-garden-DRvchVed.js",
+      "output": "windchime-garden-DRvchVed-estate-604385b92ee0-3771d9e5.js",
+      "originalSHA256": "3771d9e52e5fdda7111efcad67790734b680a5f49c10a1126c544776e6a6253d",
+      "semanticFix": false,
+      "canonicalSHA256": "3771d9e52e5fdda7111efcad67790734b680a5f49c10a1126c544776e6a6253d",
+      "outputSHA256": "a13f909ef703a6f0f388d6b253e4812a04a2b6b947d73442856c46325ac228ac",
+      "bytes": 35380
+    },
+    {
+      "source": "workspace-db-Bl_sbHub.js",
+      "output": "workspace-db-Bl_sbHub-estate-604385b92ee0-30aae5d2.js",
+      "originalSHA256": "5af7442521555c5f2f1b155ef98c0e2a3790a5521bbef3ba3f91100344c85cb4",
+      "semanticFix": true,
+      "canonicalSHA256": "30aae5d2340461483f32804903f69c1bc1c512e5accafd1b4db27c7de2f173f1",
+      "outputSHA256": "056a40c3f75b7aacce87164bf4f8d8fa10e7fa0ca57cdd91a3f2e9ebae26e8cb",
+      "bytes": 175790
+    },
+    {
+      "source": "workspace-home-DYQE6ZeW.js",
+      "output": "workspace-home-DYQE6ZeW-estate-604385b92ee0-4a6725be.js",
+      "originalSHA256": "4a6725bea7a3eedf056707f9e143f21f30444e2ba03007cbee963495c8050b94",
+      "semanticFix": false,
+      "canonicalSHA256": "4a6725bea7a3eedf056707f9e143f21f30444e2ba03007cbee963495c8050b94",
+      "outputSHA256": "5a9e47a46597fdd809199d823e51f1b6009e2d317f0ac92f7a7a1f678ec0d2a9",
+      "bytes": 69147
+    },
+    {
+      "source": "workspace-language-CfLNa6VS.js",
+      "output": "workspace-language-CfLNa6VS-estate-604385b92ee0-b13f7f78.js",
+      "originalSHA256": "b13f7f7819c4ac0e9329006f99fb77a1086b618bca66a056604dd785254fb178",
+      "semanticFix": false,
+      "canonicalSHA256": "b13f7f7819c4ac0e9329006f99fb77a1086b618bca66a056604dd785254fb178",
+      "outputSHA256": "84be18f234e09cfd2300063ecb27541f7ea133daf9e51f8b774ec8f9f38fbe01",
+      "bytes": 1125
+    },
+    {
+      "source": "workspace-navigation-rail-BkGeAopI.js",
+      "output": "workspace-navigation-rail-BkGeAopI-estate-604385b92ee0-0e7414eb.js",
+      "originalSHA256": "0e7414eb3942893b01706825fd7348d06c50cc5623737bb33533648fd81b6041",
+      "semanticFix": false,
+      "canonicalSHA256": "0e7414eb3942893b01706825fd7348d06c50cc5623737bb33533648fd81b6041",
+      "outputSHA256": "9566ef573e2bc22605560a230a3b8a6507ba149e75661eb51ce53bdd5655a077",
+      "bytes": 26778
+    },
+    {
+      "source": "workspace-palette-settings-BaRPgLtE.js",
+      "output": "workspace-palette-settings-BaRPgLtE-estate-604385b92ee0-8cd0dcbc.js",
+      "originalSHA256": "8cd0dcbc609bbd915444abc7d981d18e912e8aebf88182b95c5cdc70c9be1efb",
+      "semanticFix": false,
+      "canonicalSHA256": "8cd0dcbc609bbd915444abc7d981d18e912e8aebf88182b95c5cdc70c9be1efb",
+      "outputSHA256": "85b74fe62947a7a745c5461ee170022043c12e20172f5bcbe929f0be8522c1b9",
+      "bytes": 11292
+    },
+    {
+      "source": "workspace-record-panel-DA9dWy_A.js",
+      "output": "workspace-record-panel-DA9dWy_A-estate-604385b92ee0-78eb8ba3.js",
+      "originalSHA256": "78eb8ba33db25488ea5c70b7a4264e2a3c6dca10e2c49716e6a7aae7566ce210",
+      "semanticFix": false,
+      "canonicalSHA256": "78eb8ba33db25488ea5c70b7a4264e2a3c6dca10e2c49716e6a7aae7566ce210",
+      "outputSHA256": "d7180af7481edb4b22bf0123bcad044f3c4ef33d60288f6be1ff0bb72154dea1",
+      "bytes": 99
+    },
+    {
+      "source": "workspace-search-access-BZB1bqMo.js",
+      "output": "workspace-search-access-BZB1bqMo-estate-604385b92ee0-9a9a2429.js",
+      "originalSHA256": "9a9a2429c9fc986b6ea9d9743129bfbbc4b3dd2de60b55c80677febbcd78f9a5",
+      "semanticFix": false,
+      "canonicalSHA256": "9a9a2429c9fc986b6ea9d9743129bfbbc4b3dd2de60b55c80677febbcd78f9a5",
+      "outputSHA256": "33401f37fa74c9ef8b80f9291bc3891ffa5524124626473383eb9d80fdadcbec",
+      "bytes": 1865
+    },
+    {
+      "source": "workspace-storage-CGVbbuQy.js",
+      "output": "workspace-storage-CGVbbuQy-estate-604385b92ee0-43a41eee.js",
+      "originalSHA256": "43a41eee65ea97527ece69664368bddb5c48cc37a3bb337fa42b5707ce35124c",
+      "semanticFix": false,
+      "canonicalSHA256": "43a41eee65ea97527ece69664368bddb5c48cc37a3bb337fa42b5707ce35124c",
+      "outputSHA256": "073eb96f413ef756498f22d18ef38ee457481fbddfd6605ad0e91ee21fa74f5c",
+      "bytes": 12422
+    },
+    {
+      "source": "workspace-task-writes-CGBuBP9e.js",
+      "output": "workspace-task-writes-CGBuBP9e-estate-604385b92ee0-9177b0fb.js",
+      "originalSHA256": "9177b0fb568e4dcafd5658acc38c671bc438dd218cf3cce364ea0d4b031cf1f7",
+      "semanticFix": false,
+      "canonicalSHA256": "9177b0fb568e4dcafd5658acc38c671bc438dd218cf3cce364ea0d4b031cf1f7",
+      "outputSHA256": "88f05670d0331bb430cf59213b40a508d2cae462508343cd9ef93dcee356fa85",
+      "bytes": 3288
+    },
+    {
+      "source": "workspace-view-CA-IMbgG.js",
+      "output": "workspace-view-CA-IMbgG-estate-604385b92ee0-7ac80757.js",
+      "originalSHA256": "7ac807577c2b26c2dbf2aa3d5be83c6ad8bd00477ea8935416e0a125ea2e51b8",
+      "semanticFix": false,
+      "canonicalSHA256": "7ac807577c2b26c2dbf2aa3d5be83c6ad8bd00477ea8935416e0a125ea2e51b8",
+      "outputSHA256": "521c764e9fc04358cf8349c128742e6b30cd6a9850a518b845b09befad68410f",
+      "bytes": 31757
+    }
+  ]
+}
