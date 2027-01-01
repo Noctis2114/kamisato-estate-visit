@@ -1,5 +1,5 @@
 {
-  "asOf": "2027-01-01T01:35:29.196Z",
+  "asOf": "2027-01-01T20:44:18.064Z",
   "source": "open.er-api.com/v6/latest/SGD + api.frankfurter.dev previous weekday (refreshed on the published site by tools/refresh-snapshot.mjs)",
   "latest": {
     "result": "success",
@@ -8,8 +8,8 @@
     "terms_of_use": "https://www.exchangerate-api.com/terms",
     "time_last_update_unix": 1798761751,
     "time_last_update_utc": "Fri, 01 Jan 2027 00:02:31 +0000",
-    "time_next_update_unix": 1798848461,
-    "time_next_update_utc": "Sat, 02 Jan 2027 00:07:41 +0000",
+    "time_next_update_unix": 1798849981,
+    "time_next_update_utc": "Sat, 02 Jan 2027 00:33:01 +0000",
     "time_eol_unix": 0,
     "base_code": "SGD",
     "rates": {
